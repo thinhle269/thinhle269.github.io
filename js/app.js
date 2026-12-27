@@ -278,7 +278,7 @@ function renderProfile() {
   document.getElementById("nav-name").textContent = state.lang === "vi" && p.vietnameseName ? p.vietnameseName : p.name;
   document.getElementById("hero-name").textContent = displayName;
   document.getElementById("hero-title").textContent = pick(p.title);
-  document.getElementById("hero-affiliation").textContent = `${pick(p.faculty)} · fit.hcmute.edu.vn`;
+  document.getElementById("hero-affiliation").textContent = `${pick(p.faculty)} · vinhthinhle.fit.hcmute.edu.vn`;
   document.getElementById("hero-org").textContent = `${pick(p.department)}, ${pick(p.university)}`;
   document.getElementById("hero-email-text").textContent = p.email;
   document.getElementById("hero-avatar").src = p.avatar;
@@ -355,7 +355,7 @@ function renderProfile() {
   `;
 
   document.getElementById("footer-copy").textContent =
-    `© ${new Date().getFullYear()} ${p.name} · ${pick(p.faculty)} (fit.hcmute.edu.vn).`;
+    `© ${new Date().getFullYear()} ${p.name} · vinhthinhle.fit.hcmute.edu.vn`;
 }
 
 function isOwnerName(authorStr) {
