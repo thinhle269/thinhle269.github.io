@@ -18,11 +18,14 @@ Trang web học thuật cá nhân của **TS. Lê Vĩnh Thịnh (Dr. Vinh Thinh 
 
 ---
 
-## Giữ nhận diện & chuyển hướng từ `thinhle.fit.hcmute.edu.vn`
-- Website hiện chạy miễn phí có HTTPS tại: **`https://thinhle269.github.io/`**
-- Để giữ nguyên địa chỉ **`thinhle.fit.hcmute.edu.vn`** cho người đọc dễ tìm:
-  - **Cách A (Gắn trực tiếp tên miền trường)**: Nhờ bộ phận IT Khoa CNTT trỏ bản ghi DNS `CNAME` của `thinhle.fit.hcmute.edu.vn` về `thinhle269.github.io`, sau đó nhập `thinhle.fit.hcmute.edu.vn` vào mục **Custom domain** trong GitHub Pages Settings.
-  - **Cách B (Chuyển hướng tự động trong 10 giây)**: Thay file `index.html` trên hosting cũ `thinhle.fit.hcmute.edu.vn` bằng file `redirect-for-old-site.html` có sẵn trong thư mục này — ai truy cập link cũ sẽ tự động chuyển mượt sang website mới.
+## Gắn tên miền trường `vinhthinhle.fit.hcmute.edu.vn`
+- Website hiện chạy miễn phí, có HTTPS công khai tại: **`https://thinhle269.github.io/`**
+- Để chạy trực tiếp bằng tên miền trường **`https://vinhthinhle.fit.hcmute.edu.vn`**:
+  1. Gửi yêu cầu tới bộ phận IT Khoa CNTT (FIT-HCMUTE) tạo 1 bản ghi DNS:
+     - **Type**: `CNAME`
+     - **Host / Name**: `vinhthinhle` (tạo thành `vinhthinhle.fit.hcmute.edu.vn`)
+     - **Target / Value**: `thinhle269.github.io`
+  2. Sau khi IT trỏ DNS xong, vào GitHub **Settings → Pages → Custom domain**, nhập `vinhthinhle.fit.hcmute.edu.vn` → bấm **Save** và tích **Enforce HTTPS**. Website sẽ tự cấp chứng chỉ SSL miễn phí và chạy thẳng tại `https://vinhthinhle.fit.hcmute.edu.vn`!
 
 ---
 
