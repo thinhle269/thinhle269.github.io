@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+
+Sitemap: https://vinhthinhle-fit-hcm-ute.pages.dev/sitemap.xml
