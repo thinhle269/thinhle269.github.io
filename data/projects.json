@@ -1,0 +1,125 @@
+{
+  "projects": [
+    {
+      "id": "proj-2026-protocol",
+      "title": "Models in Secure Protocol Verification",
+      "period": "01/2026 – 02/2026",
+      "level": {
+        "en": "Institutional",
+        "vi": "Cấp Trường"
+      },
+      "role": {
+        "en": "Principal Investigator",
+        "vi": "Chủ nhiệm đề tài"
+      },
+      "endDate": "20/02/2026",
+      "result": {
+        "en": "Good",
+        "vi": "Tốt"
+      }
+    },
+    {
+      "id": "proj-2024-itevac",
+      "title": "Advanced Reliable Evacuation System with Fog Computing & IoT",
+      "period": "05/2024 – 05/2025",
+      "level": {
+        "en": "Institutional",
+        "vi": "Cấp Trường"
+      },
+      "role": {
+        "en": "Principal Investigator",
+        "vi": "Chủ nhiệm đề tài"
+      },
+      "endDate": "17/01/2025",
+      "result": {
+        "en": "Good",
+        "vi": "Tốt"
+      }
+    },
+    {
+      "id": "proj-2023-evac",
+      "title": "Smart Escape and Evacuation Model",
+      "period": "05/2023 – 05/2024",
+      "level": {
+        "en": "Institutional",
+        "vi": "Cấp Trường"
+      },
+      "role": {
+        "en": "Principal Investigator",
+        "vi": "Chủ nhiệm đề tài"
+      },
+      "endDate": "18/01/2024",
+      "result": {
+        "en": "Good",
+        "vi": "Tốt"
+      }
+    },
+    {
+      "id": "proj-2022-fog-trust",
+      "title": "Evaluation of Trust Value in Fog Computing Environment",
+      "period": "05/2022 – 05/2023",
+      "level": {
+        "en": "Institutional",
+        "vi": "Cấp Trường"
+      },
+      "role": {
+        "en": "Principal Investigator",
+        "vi": "Chủ nhiệm đề tài"
+      },
+      "endDate": "30/05/2023",
+      "result": {
+        "en": "Good",
+        "vi": "Tốt"
+      }
+    }
+  ],
+  "books": [
+    {
+      "title": "Information Security in MCC",
+      "subtitle": {
+        "en": "Security and Trust Foundations for Mobile Cloud Computing",
+        "vi": "An toàn thông tin trong Điện toán đám mây di động (MCC)"
+      },
+      "isbn": "978-632-608-401-4",
+      "authors": "Dr. Vinh Thinh Le",
+      "year": ""
+    }
+  ],
+  "researchGroups": [
+    {
+      "name": "IoT & Machine Learning",
+      "focus": {
+        "en": "International collaboration on trusted IoT, fog computing, and federated learning.",
+        "vi": "Hợp tác quốc tế về IoT tin cậy, điện toán sương mù và học liên kết."
+      },
+      "members": [
+        { "name": "Prof. Samia Bouzefrane", "affiliation": "CNAM Paris", "url": "https://samia.roc.cnam.fr" },
+        { "name": "Dr. Tran Thien Huan", "affiliation": "HCMUTE", "url": "" }
+      ]
+    },
+    {
+      "name": "Security & Formal Verification",
+      "focus": {
+        "en": "Security protocol verification, zero-trust authentication, and smart city cybersecurity.",
+        "vi": "Kiểm chứng giao thức bảo mật, xác thực zero-trust và an ninh đô thị thông minh."
+      },
+      "members": [
+        { "name": "Dr. Tran Thien Huan", "affiliation": "", "url": "" },
+        { "name": "Le Lap Duy", "affiliation": "", "url": "" },
+        { "name": "Huynh Nguyen Chinh", "affiliation": "", "url": "" }
+      ]
+    },
+    {
+      "name": "AI & Data Science",
+      "focus": {
+        "en": "Lightweight deep learning, spatial feature representations, and computer vision.",
+        "vi": "Học sâu gọn nhẹ, biểu diễn đặc trưng không gian và thị giác máy tính."
+      },
+      "members": [
+        { "name": "Prof. Nguyen Thanh Phuong", "affiliation": "", "url": "" },
+        { "name": "Dr. Nguyen Thanh Tuan", "affiliation": "", "url": "" },
+        { "name": "Tran Cong Tu", "affiliation": "", "url": "" }
+      ]
+    }
+  ]
+}

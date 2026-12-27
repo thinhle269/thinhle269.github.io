@@ -1,0 +1,71 @@
+{
+  "intro": {
+    "en": "Courses and student supervision at the Faculty of Information Technology, HCMUTE. Prospective undergraduate and graduate students interested in Cybersecurity, Trust Systems, Federated Learning, or Smart City IoT are welcome to reach out via email.",
+    "vi": "Các học phần giảng dạy và hướng dẫn sinh viên, học viên cao học tại Khoa Công nghệ Thông tin, HCMUTE. Sinh viên và học viên quan tâm đến An toàn thông tin, Hệ thống tin cậy, Học liên kết hoặc IoT Đô thị thông minh có thể liên hệ trực tiếp qua email."
+  },
+  "courses": [
+    {
+      "code": "INSE",
+      "name": {
+        "en": "Information Security & Cryptographic Protocols",
+        "vi": "An toàn Thông tin & Giao thức Mật mã"
+      },
+      "level": {
+        "en": "Undergraduate / Graduate",
+        "vi": "Đại học / Sau đại học"
+      },
+      "description": {
+        "en": "Foundations of network security, authentication protocols, homomorphic encryption, and formal protocol verification (Scyther, Tamarin).",
+        "vi": "Kiến thức nền tảng về bảo mật mạng, giao thức xác thực, mã hóa đồng cấu và kiểm chứng hình thức giao thức (Scyther, Tamarin)."
+      }
+    },
+    {
+      "code": "CLCO",
+      "name": {
+        "en": "Mobile Cloud & Fog Computing",
+        "vi": "Điện toán Đám mây & Sương mù Di động"
+      },
+      "level": {
+        "en": "Undergraduate / Graduate",
+        "vi": "Đại học / Sau đại học"
+      },
+      "description": {
+        "en": "Distributed architectures, trusted cloudlets, edge/fog resource management, and privacy-preserving federated intelligence.",
+        "vi": "Kiến trúc phân tán, cloudlet tin cậy, quản lý tài nguyên biên/sương mù và trí tuệ học liên kết bảo toàn quyền riêng tư."
+      }
+    },
+    {
+      "code": "SIOT",
+      "name": {
+        "en": "IoT & Smart City Systems",
+        "vi": "IoT & Hệ thống Đô thị Thông minh"
+      },
+      "level": {
+        "en": "Undergraduate",
+        "vi": "Đại học"
+      },
+      "description": {
+        "en": "Sensor middleware, intelligent transportation, emergency evacuation modeling, and resilient IoT deployments.",
+        "vi": "Middleware tích hợp cảm biến, giao thông thông minh, mô hình sơ tán khẩn cấp và triển khai hệ thống IoT."
+      }
+    }
+  ],
+  "supervisionTopics": [
+    {
+      "en": "Zero-Trust & Federated Learning-based Authentication",
+      "vi": "Xác thực Zero-Trust và Học liên kết (Federated Learning)"
+    },
+    {
+      "en": "Formal Verification of Security Protocols (Scyther, Tamarin, ProVerif)",
+      "vi": "Kiểm chứng hình thức giao thức bảo mật (Scyther, Tamarin, ProVerif)"
+    },
+    {
+      "en": "Trust Evaluation Models in Fog/Edge Computing & Smart Traffic",
+      "vi": "Mô hình đánh giá độ tin cậy trong Fog/Edge Computing & Giao thông thông minh"
+    },
+    {
+      "en": "Privacy-Preserving Machine Learning (Homomorphic Encryption, Differential Privacy)",
+      "vi": "Học máy bảo toàn quyền riêng tư (Mã hóa đồng cấu, Tính riêng tư vi phân)"
+    }
+  ]
+}

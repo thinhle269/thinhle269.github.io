@@ -1,0 +1,186 @@
+{
+  "name": "Dr. Vinh Thinh Le",
+  "vietnameseName": "TS. Lê Vĩnh Thịnh",
+  "title": {
+    "en": "Ph.D., Lecturer & Researcher",
+    "vi": "Tiến sĩ, Giảng viên & Nhà nghiên cứu"
+  },
+  "department": {
+    "en": "Department of Information Technology",
+    "vi": "Bộ môn Công nghệ Thông tin"
+  },
+  "faculty": {
+    "en": "Faculty of Information Technology",
+    "vi": "Khoa Công nghệ Thông tin"
+  },
+  "university": {
+    "en": "Ho Chi Minh City University of Technology and Engineering (HCMUTE)",
+    "vi": "Trường Đại học Sư phạm Kỹ thuật TP. Hồ Chí Minh (HCMUTE)"
+  },
+  "location": {
+    "en": "Ho Chi Minh City, Vietnam",
+    "vi": "TP. Hồ Chí Minh, Việt Nam"
+  },
+  "address": {
+    "en": "01 Vo Van Ngan Street, Thu Duc City, Ho Chi Minh City, Vietnam",
+    "vi": "Số 01 Võ Văn Ngân, TP. Thủ Đức, TP. Hồ Chí Minh, Việt Nam"
+  },
+  "email": "thinhlv@hcmute.edu.vn",
+  "avatar": "assets/images/avatar.png",
+  "logo": "assets/images/hcmute-fit.png",
+  "orcid": "0000-0001-5951-096X",
+  "scholarId": "06yen7sAAAAJ",
+  "openAlexId": "A5080434649",
+  "links": [
+    {
+      "id": "scholar",
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?hl=en&user=06yen7sAAAAJ&view_op=list_works&sortby=pubdate"
+    },
+    {
+      "id": "orcid",
+      "label": "ORCID",
+      "url": "https://orcid.org/0000-0001-5951-096X"
+    },
+    {
+      "id": "openalex",
+      "label": "OpenAlex",
+      "url": "https://openalex.org/authors/A5080434649"
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "url": "https://github.com/thinhle269"
+    },
+    {
+      "id": "faculty",
+      "label": "FIT - HCMUTE",
+      "url": "https://fit.hcmute.edu.vn"
+    }
+  ],
+  "biography": {
+    "en": [
+      "Dr. Vinh Thinh Le received his Ph.D. in Computer Science from the Conservatoire National des Arts et Métiers (CNAM), Paris, France in 2017. He has been a faculty member at the Faculty of Information Technology, Ho Chi Minh City University of Technology and Engineering (HCMUTE) since 2008.",
+      "His research focuses on trust and reputation systems, cybersecurity and formal security protocol verification, privacy-preserving federated learning, mobile cloud/fog computing, and intelligent IoT architectures for smart cities. He leads national and institutional research projects and actively collaborates with international research groups in France and Vietnam."
+    ],
+    "vi": [
+      "TS. Lê Vĩnh Thịnh nhận bằng Tiến sĩ Khoa học Máy tính tại Học viện Quốc gia về Nghệ thuật và Kỹ nghệ (CNAM), Paris, Pháp năm 2017. Thầy công tác giảng dạy và nghiên cứu tại Khoa Công nghệ Thông tin, Trường Đại học Sư phạm Kỹ thuật TP. Hồ Chí Minh (HCMUTE) từ năm 2008.",
+      "Hướng nghiên cứu chính của thầy tập trung vào hệ thống tin cậy và uy tín (trust & reputation systems), an toàn thông tin và kiểm chứng hình thức giao thức bảo mật, học liên kết bảo toàn quyền riêng tư (federated learning), điện toán đám mây/sương mù di động và hệ thống IoT thông minh cho đô thị thông minh."
+    ]
+  },
+  "researchInterests": [
+    {
+      "title": {
+        "en": "Trust & Reputation Systems",
+        "vi": "Hệ thống Tin cậy & Uy tín"
+      },
+      "description": {
+        "en": "Fuzzy logic, cloud theory, and neuro-fuzzy trust evaluation models for fog computing, smart traffic, and mobile environments.",
+        "vi": "Mô hình đánh giá độ tin cậy dựa trên logic mờ, lý thuyết đám mây và mạng nơ-ron mờ cho điện toán sương mù và giao thông thông minh."
+      },
+      "icon": "shield"
+    },
+    {
+      "title": {
+        "en": "Cybersecurity & Protocol Verification",
+        "vi": "An toàn thông tin & Kiểm chứng giao thức"
+      },
+      "description": {
+        "en": "Zero-trust authentication, property-based token attestation, homomorphic encryption, and formal verification with Scyther & Tamarin.",
+        "vi": "Xác thực zero-trust, chứng thực token, mã hóa đồng cấu và kiểm chứng hình thức giao thức bảo mật với Scyther & Tamarin."
+      },
+      "icon": "lock"
+    },
+    {
+      "title": {
+        "en": "Federated Learning & Privacy",
+        "vi": "Học liên kết & Bảo toàn quyền riêng tư"
+      },
+      "description": {
+        "en": "Privacy-preserving federated learning, secure aggregation, backdoor defense, and differential privacy in distributed intelligence.",
+        "vi": "Học liên kết bảo toàn quyền riêng tư, tổng hợp an toàn, phòng thủ tấn công backdoor và tính riêng tư vi phân."
+      },
+      "icon": "network"
+    },
+    {
+      "title": {
+        "en": "Mobile Cloud, Fog & Smart City IoT",
+        "vi": "Đám mây di động, Fog & IoT Đô thị thông minh"
+      },
+      "description": {
+        "en": "Trusted evacuation systems (iTEVAC), dynamic traffic optimization (DTOS), and lightweight deep learning for edge/IoT systems.",
+        "vi": "Hệ thống sơ tán thông minh tin cậy (iTEVAC), tối ưu hóa giao thông động (DTOS) và học sâu gọn nhẹ cho hệ thống biên/IoT."
+      },
+      "icon": "cpu"
+    }
+  ],
+  "timeline": [
+    {
+      "period": "2008 – Present",
+      "role": {
+        "en": "Lecturer & Researcher",
+        "vi": "Giảng viên & Nhà nghiên cứu"
+      },
+      "institution": "Faculty of Information Technology, HCMUTE, Vietnam",
+      "detail": {
+        "en": "Teaching undergraduate & graduate courses; Principal Investigator of institutional research projects in Security, Fog Computing, and Smart Systems.",
+        "vi": "Giảng dạy đại học & sau đại học; Chủ nhiệm các đề tài nghiên cứu khoa học về An toàn thông tin, Điện toán sương mù và Hệ thống thông minh."
+      }
+    },
+    {
+      "period": "2014 – 2017",
+      "role": {
+        "en": "Ph.D. in Computer Science",
+        "vi": "Tiến sĩ Khoa học Máy tính"
+      },
+      "institution": "Conservatoire National des Arts et Métiers (CNAM), Paris, France",
+      "detail": {
+        "en": "Dissertation: \"Security and Trust in Mobile Cloud Computing\" (La sécurité et la confiance pour le Cloud computing mobile).",
+        "vi": "Luận án: \"Security and Trust in Mobile Cloud Computing\" (La sécurité et la confiance pour le Cloud computing mobile)."
+      }
+    }
+  ],
+  "news": [
+    {
+      "date": "2026",
+      "text": {
+        "en": "Paper \"V-TrustFL: A validation-driven neuro-fuzzy federated learning framework for zero-trust continuous mobile authentication\" accepted in Neurocomputing (Elsevier).",
+        "vi": "Bài báo \"V-TrustFL\" về học liên kết nơ-ron mờ cho xác thực di động zero-trust được đăng trên tạp chí Neurocomputing (Elsevier)."
+      }
+    },
+    {
+      "date": "2026",
+      "text": {
+        "en": "Paper \"TrafTrust-Fed: Traffic-Trust Federated Learning with Fuzzy Inference\" published in IET Intelligent Transport Systems (Wiley).",
+        "vi": "Bài báo \"TrafTrust-Fed\" công bố trên IET Intelligent Transport Systems (Wiley)."
+      }
+    },
+    {
+      "date": "2026-02",
+      "text": {
+        "en": "Completed Institutional Research Project \"Models in Secure Protocol Verification\" with Good evaluation.",
+        "vi": "Nghiệm thu đề tài nghiên cứu cấp trường \"Models in Secure Protocol Verification\" đạt loại Tốt."
+      }
+    },
+    {
+      "date": "2025",
+      "text": {
+        "en": "Published two first-author articles in IEEE Access on Federated Learning Trust Evaluation in Fog Computing and PTA-HE for Secure Mobile Computing.",
+        "vi": "Công bố 02 bài báo tác giả chính trên IEEE Access về đánh giá độ tin cậy học liên kết trong Fog Computing và mã hóa đồng cấu PTA-HE."
+      }
+    }
+  ],
+  "scholarMetrics": {
+    "citationsAll": 407,
+    "citationsSince2021": 338,
+    "hIndexAll": 8,
+    "hIndexSince2021": 7,
+    "i10IndexAll": 8,
+    "i10IndexSince2021": 5
+  },
+  "metricsNote": {
+    "en": "Synced from Google Scholar (407 citations, h-index 8, i10-index 8) and enriched with DOIs from ORCID, OpenAlex & CrossRef.",
+    "vi": "Đồng bộ từ Google Scholar (407 trích dẫn, h-index 8, i10-index 8) và bổ sung DOI chính thức từ ORCID, OpenAlex & CrossRef."
+  },
+  "lastUpdated": "2026-12-27"
+}
