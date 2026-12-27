@@ -1,53 +1,45 @@
 {
-  "duration": 153.88,
+  "duration": 29.0,
   "chapters": [
-    {
-      "id": "intro",
-      "short": "Giới thiệu",
-      "years": "2011 – 2026",
-      "title": "Hành trình Nghiên cứu & Công bố Khoa học",
-      "start": 0.0,
-      "duration": 15.16
-    },
     {
       "id": "m1",
       "short": "2011–2014",
       "years": "2011 – 2014",
-      "title": "Khởi đầu & Nền tảng Bảo mật Đám mây",
-      "start": 15.16,
-      "duration": 22.35
+      "title": "Foundations in Mobile Cloud Security",
+      "start": 0.0,
+      "duration": 5.5
     },
     {
       "id": "m2",
       "short": "2015–2017",
       "years": "2015 – 2017",
-      "title": "Dấu ấn Tiến sĩ tại CNAM, Paris",
-      "start": 37.51,
-      "duration": 28.05
+      "title": "Ph.D. Research at CNAM, Paris",
+      "start": 5.5,
+      "duration": 5.5
     },
     {
       "id": "m3",
       "short": "2019–2021",
       "years": "2019 – 2021",
-      "title": "Mở rộng IoT, Cloud Theory & Fog Computing",
-      "start": 65.56,
-      "duration": 19.15
+      "title": "IoT, Cloud Theory & Fog Computing",
+      "start": 11.0,
+      "duration": 5.5
     },
     {
       "id": "m4",
       "short": "2022–2024",
       "years": "2022 – 2024",
-      "title": "Đô thị Thông minh & Kiểm chứng Giao thức",
-      "start": 84.71,
-      "duration": 29.32
+      "title": "Smart Cities & Formal Protocol Verification",
+      "start": 16.5,
+      "duration": 6.0
     },
     {
       "id": "m5",
       "short": "2025–2026",
       "years": "2025 – 2026",
-      "title": "Học liên kết Zero-Trust & Tầm ảnh hưởng",
-      "start": 114.02,
-      "duration": 39.86
+      "title": "Zero-Trust Federated Learning & Research Impact",
+      "start": 22.5,
+      "duration": 6.5
     }
   ]
 }
