@@ -10,7 +10,7 @@ Trang web học thuật cá nhân của **TS. Lê Vĩnh Thịnh (Dr. Vinh Thinh 
 - **Clip Video Lộ trình Nghiên cứu & Xuất bản (`2011–2026`)**: Video dạng roadmap thuyết minh giọng nữ trầm nhẹ nhàng kèm các mốc bấm chuyển nhanh từng giai đoạn.
 - **Không cần sửa HTML/CSS khi cập nhật**: Toàn bộ dữ liệu tách biệt thành 4 file JSON sạch trong thư mục `data/`.
 - **Công bố khoa học thông minh**:
-  - Đầy đủ **42 công trình** (27 tác giả chính) từ **Google Scholar + ORCID + OpenAlex + CrossRef**, hiển thị chỉ số xác thực (**407 trích dẫn · h-index 8 · i10-index 8**).
+  - Đầy đủ **42 công trình** (29 tác giả chính gồm First & Corresponding) từ **Google Scholar + ORCID + OpenAlex + CrossRef**, hiển thị chỉ số xác thực (**407 trích dẫn · h-index 8 · i10-index 8**).
   - Tự động chia theo **Năm (2026 → 2011)** hoặc **Ưu tiên Tác giả chính (Main Author First)**.
   - Bộ lọc nhanh: **Tất cả / ★ Tác giả chính / Đồng tác giả**, theo loại hình, tìm kiếm tức thì, nút **DOI / Code / Scholar** và sao chép **APA / BibTeX** 1 cú click.
 - **Song ngữ Anh / Việt** + **Giao diện Sáng / Tối** + **In CV trực tiếp**.
