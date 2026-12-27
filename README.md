@@ -3,13 +3,26 @@
 Trang web học thuật cá nhân của **TS. Lê Vĩnh Thịnh (Dr. Vinh Thinh Le)** — Giảng viên & Nhà nghiên cứu, Khoa Công nghệ Thông tin, Trường Đại học Sư phạm Kỹ thuật TP. HCM (HCMUTE).
 
 ## Điểm nổi bật
+- **Giao diện tương tác 3D hiện đại**:
+  - Mạng lưới 3D **Federated Trust & Fog Computing** ở phần Hero (kéo chuột xoay 3D, chuyển đổi cấu trúc *Federated / Fog Torus / Protocol Lattice*).
+  - **Bản đồ 3D Công trình & Hướng nghiên cứu**: Toàn bộ 42 bài báo hiển thị trong không gian 3D theo 4 lĩnh vực, lọc nhanh Tác giả chính / Đồng tác giả, rê chuột xem chi tiết và nhấn để nhảy thẳng tới bài báo.
+  - Hiệu ứng nghiêng 3D + phản chiếu ánh sáng trên thẻ và mô hình sách bìa cứng 3D.
+- **Clip Video Lộ trình Nghiên cứu & Xuất bản (`2011–2026`)**: Video dạng roadmap thuyết minh giọng nữ trầm nhẹ nhàng kèm các mốc bấm chuyển nhanh từng giai đoạn.
 - **Không cần sửa HTML/CSS khi cập nhật**: Toàn bộ dữ liệu tách biệt thành 4 file JSON sạch trong thư mục `data/`.
 - **Công bố khoa học thông minh**:
-  - Đầy đủ công trình từ **Google Scholar + ORCID + OpenAlex + CrossRef**.
+  - Đầy đủ **42 công trình** (27 tác giả chính) từ **Google Scholar + ORCID + OpenAlex + CrossRef**, hiển thị chỉ số xác thực (**407 trích dẫn · h-index 8 · i10-index 8**).
   - Tự động chia theo **Năm (2026 → 2011)** hoặc **Ưu tiên Tác giả chính (Main Author First)**.
-  - Bộ lọc nhanh: **Tất cả / ★ Tác giả chính / Đồng tác giả**, theo loại hình (Tạp chí, Hội nghị, Chương sách, Preprint, Luận án, Artifact), tìm kiếm tức thì, sao chép **APA** & **BibTeX** 1 cú click.
+  - Bộ lọc nhanh: **Tất cả / ★ Tác giả chính / Đồng tác giả**, theo loại hình, tìm kiếm tức thì, nút **DOI / Code / Scholar** và sao chép **APA / BibTeX** 1 cú click.
 - **Song ngữ Anh / Việt** + **Giao diện Sáng / Tối** + **In CV trực tiếp**.
 - **Trình quản lý nội dung trực quan (`admin.html`)**: Thêm bài báo, nhập nhanh từ BibTeX, cập nhật chỉ số Scholar, thêm đề tài/tin mới mà không cần biết lập trình.
+
+---
+
+## Giữ nhận diện & chuyển hướng từ `thinhle.fit.hcmute.edu.vn`
+- Website hiện chạy miễn phí có HTTPS tại: **`https://thinhle269.github.io/`**
+- Để giữ nguyên địa chỉ **`thinhle.fit.hcmute.edu.vn`** cho người đọc dễ tìm:
+  - **Cách A (Gắn trực tiếp tên miền trường)**: Nhờ bộ phận IT Khoa CNTT trỏ bản ghi DNS `CNAME` của `thinhle.fit.hcmute.edu.vn` về `thinhle269.github.io`, sau đó nhập `thinhle.fit.hcmute.edu.vn` vào mục **Custom domain** trong GitHub Pages Settings.
+  - **Cách B (Chuyển hướng tự động trong 10 giây)**: Thay file `index.html` trên hosting cũ `thinhle.fit.hcmute.edu.vn` bằng file `redirect-for-old-site.html` có sẵn trong thư mục này — ai truy cập link cũ sẽ tự động chuyển mượt sang website mới.
 
 ---
 

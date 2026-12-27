@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dr. Vinh Thinh Le — Lecturer &amp; Researcher | FIT-HCMUTE</title>
-  <meta name="description" content="Academic homepage of Dr. Vinh Thinh Le (TS. Lê Vĩnh Thịnh), Lecturer & Researcher at the Faculty of Information Technology, HCMUTE, Vietnam. Trust & Reputation Systems, Cybersecurity, Federated Learning, Mobile Cloud & Fog Computing, Smart City IoT." />
+  <title>Dr. Vinh Thinh Le (TS. Lê Vĩnh Thịnh) — fit.hcmute.edu.vn | Lecturer &amp; Researcher</title>
+  <meta name="description" content="Official academic homepage of Dr. Vinh Thinh Le (TS. Lê Vĩnh Thịnh) — Department of Information Technology, FIT HCMUTE (fit.hcmute.edu.vn / thinhle.fit.hcmute.edu.vn). Trust & Reputation Systems, Cybersecurity, Federated Learning, Mobile Cloud & Fog Computing, Smart City IoT." />
+  <meta name="keywords" content="Vinh Thinh Le, Le Vinh Thinh, thinhle.fit.hcmute.edu.vn, fit.hcmute.edu.vn, HCMUTE, Trust Systems, Federated Learning, Fog Computing, Cybersecurity" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -18,12 +19,13 @@
         <img src="assets/images/hcmute-fit.png" alt="FIT HCMUTE Logo" class="brand-logo" />
         <div class="brand-text">
           <span class="brand-name" id="nav-name">Dr. Vinh Thinh Le</span>
-          <span class="brand-sub">FIT · HCMUTE</span>
+          <span class="brand-sub">fit.hcmute.edu.vn</span>
         </div>
       </a>
 
       <nav class="nav-links" id="nav-links" aria-label="Main navigation">
         <a href="#about" data-i18n="nav_about">About</a>
+        <a href="#roadmap" data-i18n="nav_roadmap">Roadmap</a>
         <a href="#research" data-i18n="nav_research">Research</a>
         <a href="#publications" data-i18n="nav_publications">Publications</a>
         <a href="#projects" data-i18n="nav_projects">Projects</a>
@@ -47,9 +49,17 @@
   </header>
 
   <main>
-    <!-- Hero / Academic Masthead -->
+    <!-- Hero / Academic Masthead with Interactive 3D Federated Trust Network -->
     <section class="hero">
       <div class="hero-backdrop" aria-hidden="true"></div>
+      <canvas id="hero-3d-canvas" class="hero-3d-canvas" aria-label="Interactive 3D Federated Trust and Fog Network"></canvas>
+      <div class="hero-3d-controls" role="group" aria-label="3D Network Topology Controls">
+        <span class="hero-3d-hint" data-i18n="hint_3d_drag">3D Network · Drag to orbit</span>
+        <button type="button" class="topo-btn active" data-topo="federated">Federated</button>
+        <button type="button" class="topo-btn" data-topo="fog">Fog Torus</button>
+        <button type="button" class="topo-btn" data-topo="lattice">Lattice</button>
+        <button type="button" class="topo-btn" id="hero-3d-pause" title="Pause/Resume 3D">❚❚</button>
+      </div>
       <div class="container hero-grid">
         <div class="hero-content">
           <div class="affiliation-badge">
@@ -132,14 +142,73 @@
       </div>
     </section>
 
+    <!-- Research & Publication Journey Roadmap Video -->
+    <section id="roadmap" class="section section-tinted">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <span class="section-eyebrow" data-i18n="eyebrow_roadmap">Video Introduction · 2011–2026</span>
+            <h2 class="section-title" data-i18n="heading_roadmap">Research &amp; Publication Roadmap</h2>
+            <p class="section-desc" data-i18n="desc_roadmap">A visual roadmap narrating Dr. Vinh Thinh Le's 15-year academic journey from foundational mobile cloud security and Ph.D. research at CNAM Paris to Zero-Trust Federated Learning and Smart City IoT.</p>
+          </div>
+          <span class="badge badge-main" data-i18n="badge_voice">Vietnamese Narration · Soft Warm Voice</span>
+        </div>
+
+        <div class="roadmap-theater card">
+          <div class="roadmap-video-wrap">
+            <video id="roadmap-video" class="roadmap-video" controls preload="metadata" playsinline poster="assets/media/roadmap-poster.jpg">
+              <source src="assets/media/research-roadmap.mp4" type="video/mp4" />
+              Your browser does not support HTML5 video.
+            </video>
+          </div>
+          <div class="roadmap-chapters" id="roadmap-chapters" role="group" aria-label="Video roadmap milestones">
+            <!-- Populated dynamically from assets/media/roadmap-chapters.json -->
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Research Interests -->
-    <section id="research" class="section section-tinted">
+    <section id="research" class="section">
       <div class="container">
         <div class="section-header">
           <span class="section-eyebrow" data-i18n="eyebrow_research">Focus Areas</span>
           <h2 class="section-title" data-i18n="heading_research">Research Interests</h2>
         </div>
         <div id="interests-grid" class="interests-grid"></div>
+
+        <!-- Interactive 3D Research & Publications Constellation -->
+        <div class="galaxy-3d-card card mt-lg">
+          <div class="galaxy-3d-header">
+            <div>
+              <span class="section-eyebrow" data-i18n="eyebrow_3d">Interactive 3D Explorer</span>
+              <h3 style="margin:0;" data-i18n="heading_3d_galaxy">3D Research &amp; Publication Constellation</h3>
+              <p class="section-desc" style="margin-top:4px;" data-i18n="desc_3d_galaxy">Drag 360° to orbit, scroll to zoom, hover any node to inspect a paper, and click to jump directly to it below. Larger glowing nodes represent higher citations; emerald-ringed nodes mark Main Author works.</p>
+            </div>
+            <div class="galaxy-3d-toolbar">
+              <div class="g3d-filter-group">
+                <button type="button" class="g3d-btn active" data-g3d-filter="all" data-i18n="filter_all">All Works</button>
+                <button type="button" class="g3d-btn" data-g3d-filter="main" data-i18n="filter_main">Main Author</button>
+                <button type="button" class="g3d-btn" data-g3d-filter="coauthor" data-i18n="filter_coauthor">Co-author</button>
+              </div>
+              <div class="g3d-zoom-group">
+                <button type="button" class="g3d-btn" id="g3d-zoom-in" title="Zoom in">+</button>
+                <button type="button" class="g3d-btn" id="g3d-zoom-out" title="Zoom out">−</button>
+                <button type="button" class="g3d-btn" id="g3d-reset" title="Reset 3D camera">↺</button>
+              </div>
+            </div>
+          </div>
+          <div class="galaxy-3d-stage">
+            <canvas id="galaxy-3d-canvas" aria-label="Interactive 3D Publications Constellation"></canvas>
+            <div id="galaxy-3d-tooltip" class="galaxy-3d-tooltip" role="tooltip"></div>
+            <div class="galaxy-3d-legend">
+              <span><i class="lg-dot lg-main"></i> <span data-i18n="legend_main">Main Author</span></span>
+              <span><i class="lg-dot lg-sec"></i> Cybersecurity</span>
+              <span><i class="lg-dot lg-iot"></i> IoT &amp; Fog</span>
+              <span><i class="lg-dot lg-ai"></i> Lightweight AI</span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -195,7 +264,11 @@
 
         <div class="results-bar">
           <span id="results-summary">Showing 0 publications</span>
-          <button type="button" class="link-btn hidden" id="reset-filters-btn" data-i18n="reset_filters">Reset filters</button>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <span id="live-sync-badge" class="badge badge-subtle" title="Checks OpenAlex & ORCID live in browser for newly published papers">⟳ Auto-Sync</span>
+            <button type="button" class="link-btn" id="live-sync-btn" data-i18n="btn_sync_now">Sync Now</button>
+            <button type="button" class="link-btn hidden" id="reset-filters-btn" data-i18n="reset_filters">Reset filters</button>
+          </div>
         </div>
 
         <!-- Publication List Container -->
@@ -295,6 +368,7 @@
   <!-- Toast Notification -->
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
+  <script src="js/scene3d.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>
