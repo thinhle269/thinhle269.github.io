@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Vinh Thinh Le — Lecturer &amp; Researcher | FIT-HCMUTE</title>
+  <meta name="description" content="Academic homepage of Dr. Vinh Thinh Le (TS. Lê Vĩnh Thịnh), Lecturer & Researcher at the Faculty of Information Technology, HCMUTE, Vietnam. Trust & Reputation Systems, Cybersecurity, Federated Learning, Mobile Cloud & Fog Computing, Smart City IoT." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Sticky Top Navigation -->
+  <header class="topbar" id="top">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <img src="assets/images/hcmute-fit.png" alt="FIT HCMUTE Logo" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name" id="nav-name">Dr. Vinh Thinh Le</span>
+          <span class="brand-sub">FIT · HCMUTE</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="#research" data-i18n="nav_research">Research</a>
+        <a href="#publications" data-i18n="nav_publications">Publications</a>
+        <a href="#projects" data-i18n="nav_projects">Projects</a>
+        <a href="#teaching" data-i18n="nav_teaching">Teaching</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="icon-pill" id="lang-toggle" type="button" title="Switch Language / Đổi ngôn ngữ">
+          <span id="lang-label">VI</span>
+        </button>
+        <button class="icon-pill" id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle Light/Dark Mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Academic Masthead -->
+    <section class="hero">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="affiliation-badge">
+            <span class="dot"></span>
+            <span id="hero-affiliation">Faculty of Information Technology · HCMUTE</span>
+          </div>
+          <h1 class="hero-title" id="hero-name">Dr. Vinh Thinh Le</h1>
+          <p class="hero-subtitle" id="hero-title">Ph.D., Lecturer &amp; Researcher</p>
+          <p class="hero-org" id="hero-org">Department of Information Technology, Ho Chi Minh City University of Technology and Engineering (HCMUTE), Vietnam</p>
+
+          <div class="hero-links" id="hero-links">
+            <!-- Populated from data/profile.json -->
+          </div>
+
+          <div class="hero-actions">
+            <a href="#publications" class="btn btn-primary" data-i18n="cta_publications">Browse Publications</a>
+            <button type="button" class="btn btn-secondary" id="copy-email-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span id="hero-email-text">thinhlv@hcmute.edu.vn</span>
+            </button>
+            <button type="button" class="btn btn-ghost" onclick="window.print()" data-i18n="cta_print">Print CV</button>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <div class="avatar-frame">
+            <img id="hero-avatar" src="assets/images/avatar.png" alt="Dr. Vinh Thinh Le" />
+          </div>
+          <div class="orcid-strip">
+            <span class="orcid-tag">ORCID</span>
+            <a id="hero-orcid" href="https://orcid.org/0000-0001-5951-096X" target="_blank" rel="noopener">0000-0001-5951-096X</a>
+          </div>
+          <div class="metrics-grid" id="hero-metrics">
+            <div class="metric">
+              <span class="metric-val" id="stat-total">--</span>
+              <span class="metric-lbl" data-i18n="stat_total">Publications</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val metric-accent" id="stat-main">--</span>
+              <span class="metric-lbl" data-i18n="stat_main">Main Author</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val" id="stat-citations">--</span>
+              <span class="metric-lbl" data-i18n="stat_citations">Scholar Citations</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val" id="stat-hindex">--</span>
+              <span class="metric-lbl" data-i18n="stat_hindex">h-index / i10</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About & Academic Background -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="eyebrow_about">Academic Profile</span>
+          <h2 class="section-title" data-i18n="heading_about">About &amp; Background</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="card bio-card">
+            <h3 data-i18n="heading_bio">Biography</h3>
+            <div id="bio-paragraphs" class="prose"></div>
+
+            <h3 class="mt-lg" data-i18n="heading_timeline">Education &amp; Academic Appointments</h3>
+            <div id="timeline-list" class="timeline"></div>
+          </div>
+
+          <div class="card news-card">
+            <div class="card-header-inline">
+              <h3 data-i18n="heading_news">Recent Highlights</h3>
+              <span class="badge badge-subtle" id="last-updated-badge">Updated 2026</span>
+            </div>
+            <ul id="news-list" class="news-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Interests -->
+    <section id="research" class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="eyebrow_research">Focus Areas</span>
+          <h2 class="section-title" data-i18n="heading_research">Research Interests</h2>
+        </div>
+        <div id="interests-grid" class="interests-grid"></div>
+      </div>
+    </section>
+
+    <!-- Publications (Main Interactive Section) -->
+    <section id="publications" class="section">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <span class="section-eyebrow" data-i18n="eyebrow_pubs">Scholarly Output</span>
+            <h2 class="section-title" data-i18n="heading_pubs">Publications</h2>
+            <p class="section-desc" id="pubs-meta-note"></p>
+          </div>
+          <div class="view-mode-switch" role="group" aria-label="Grouping mode">
+            <button type="button" class="mode-btn active" data-mode="year" data-i18n="mode_by_year">Group by Year</button>
+            <button type="button" class="mode-btn" data-mode="role" data-i18n="mode_by_role">Main Author First</button>
+          </div>
+        </div>
+
+        <!-- Filter & Search Controls -->
+        <div class="pub-controls card">
+          <div class="pub-controls-top">
+            <div class="role-tabs" role="tablist" aria-label="Filter by authorship role">
+              <button type="button" class="role-tab active" data-role="all">
+                <span data-i18n="filter_all">All Works</span>
+                <span class="tab-count" id="count-all">0</span>
+              </button>
+              <button type="button" class="role-tab role-tab-main" data-role="main">
+                <span class="star-icon">★</span>
+                <span data-i18n="filter_main">Main Author</span>
+                <span class="tab-count" id="count-main">0</span>
+              </button>
+              <button type="button" class="role-tab" data-role="coauthor">
+                <span data-i18n="filter_coauthor">Co-author</span>
+                <span class="tab-count" id="count-coauthor">0</span>
+              </button>
+            </div>
+
+            <div class="search-year-wrap">
+              <div class="search-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <input type="search" id="pub-search" placeholder="Search title, author, venue, DOI..." autocomplete="off" />
+              </div>
+              <select id="pub-year-filter" aria-label="Filter by year">
+                <option value="all">All Years</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="type-chips" id="type-chips" aria-label="Filter by publication type">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <div class="results-bar">
+          <span id="results-summary">Showing 0 publications</span>
+          <button type="button" class="link-btn hidden" id="reset-filters-btn" data-i18n="reset_filters">Reset filters</button>
+        </div>
+
+        <!-- Publication List Container -->
+        <div id="publications-container" class="publications-container"></div>
+      </div>
+    </section>
+
+    <!-- Research Projects, Book & Collaborators -->
+    <section id="projects" class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="eyebrow_projects">Funded Research &amp; Collaboration</span>
+          <h2 class="section-title" data-i18n="heading_projects">Projects, Books &amp; Research Groups</h2>
+        </div>
+
+        <div class="card projects-card">
+          <h3 data-i18n="heading_funded_projects">Research Projects</h3>
+          <div class="table-wrap">
+            <table class="projects-table">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th data-i18n="th_title">Project Title</th>
+                  <th data-i18n="th_period">Period</th>
+                  <th data-i18n="th_level">Level</th>
+                  <th data-i18n="th_role">Role</th>
+                  <th data-i18n="th_result">Result</th>
+                </tr>
+              </thead>
+              <tbody id="projects-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="book-groups-grid">
+          <div class="card book-card">
+            <span class="section-eyebrow" data-i18n="eyebrow_book">Monograph / Textbook</span>
+            <h3 data-i18n="heading_book">Published Book</h3>
+            <div id="books-list"></div>
+          </div>
+
+          <div class="card groups-card">
+            <span class="section-eyebrow" data-i18n="eyebrow_groups">Collaborations</span>
+            <h3 data-i18n="heading_groups">Research Groups</h3>
+            <div id="groups-list" class="groups-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Teaching & Student Supervision -->
+    <section id="teaching" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="eyebrow_teaching">Education &amp; Mentorship</span>
+          <h2 class="section-title" data-i18n="heading_teaching">Teaching &amp; Supervision</h2>
+          <p class="section-desc" id="teaching-intro"></p>
+        </div>
+
+        <div class="teaching-grid">
+          <div class="courses-list" id="courses-list"></div>
+          <div class="card supervision-card">
+            <h3 data-i18n="heading_supervision">Thesis &amp; Research Topics for Students</h3>
+            <ul id="supervision-list" class="supervision-list"></ul>
+            <a href="#contact" class="btn btn-secondary mt-md" data-i18n="cta_supervision">Inquire about Thesis Supervision</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-tinted">
+      <div class="container">
+        <div class="contact-box card">
+          <div class="contact-left">
+            <span class="section-eyebrow" data-i18n="eyebrow_contact">Get in Touch</span>
+            <h2 class="section-title" data-i18n="heading_contact">Contact &amp; Academic Profiles</h2>
+            <p class="contact-desc" data-i18n="contact_desc">For research collaboration, peer review invitations, graduate/undergraduate thesis supervision, or academic inquiries, please contact via institutional email.</p>
+          </div>
+          <div class="contact-details" id="contact-details"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p id="footer-copy">© 2026 Dr. Vinh Thinh Le · Faculty of Information Technology, HCMUTE.</p>
+      <div class="footer-links">
+        <a href="https://scholar.google.com/citations?hl=en&user=06yen7sAAAAJ&view_op=list_works&sortby=pubdate" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="https://orcid.org/0000-0001-5951-096X" target="_blank" rel="noopener">ORCID</a>
+        <a href="admin.html" class="admin-link" data-i18n="footer_manage">Content Manager</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

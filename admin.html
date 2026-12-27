@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Content Manager — Dr. Vinh Thinh Le</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Lora:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .admin-wrap { max-width: 1080px; margin: 32px auto 64px; padding: 0 20px; }
+    .admin-banner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 24px; }
+    .admin-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+    .admin-tab { padding: 9px 16px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); color: var(--ink-secondary); font-weight: 600; cursor: pointer; }
+    .admin-tab.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .admin-panel { display: none; }
+    .admin-panel.active { display: block; }
+    .form-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .form-full { grid-column: 1 / -1; }
+    .field label { display: block; font-size: 0.82rem; font-weight: 600; color: var(--ink-secondary); margin-bottom: 5px; }
+    .field input, .field select, .field textarea {
+      width: 100%; padding: 9px 12px; border-radius: 9px; border: 1px solid var(--border-strong);
+      background: var(--bg); color: var(--ink); font-family: var(--font-sans); font-size: 0.9rem;
+    }
+    .field textarea { min-height: 92px; resize: vertical; }
+    .checkbox-row { display: flex; align-items: center; gap: 10px; padding-top: 24px; font-weight: 600; color: var(--accent); }
+    .checkbox-row input { width: 18px; height: 18px; }
+    .status-pill { padding: 6px 12px; border-radius: 999px; font-size: 0.8rem; font-weight: 600; background: var(--bg-tinted); border: 1px solid var(--border); }
+    .status-pill.live { background: var(--accent-soft); color: var(--accent); border-color: var(--accent-border); }
+    .item-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; padding: 14px; border: 1px solid var(--border); border-radius: 10px; background: var(--bg); margin-bottom: 10px; }
+    .item-row-actions { display: flex; gap: 6px; flex-shrink: 0; }
+    .btn-sm { padding: 6px 11px; font-size: 0.8rem; border-radius: 7px; }
+    .btn-danger { background: #fee2e2; color: #b91c1c; border: 1px solid #fecaca; }
+    .btn-danger:hover { background: #fecaca; }
+    @media (max-width: 720px) { .form-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/images/hcmute-fit.png" alt="FIT HCMUTE" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">Content Manager</span>
+          <span class="brand-sub">Dr. Vinh Thinh Le</span>
+        </div>
+      </a>
+      <div class="topbar-actions">
+        <span id="server-status" class="status-pill">Static Mode (Download JSON)</span>
+        <a href="index.html" class="btn btn-secondary btn-sm">← Xem trang web</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-wrap">
+    <div class="admin-banner">
+      <div>
+        <h1 class="section-title">Quản lý nội dung Website (Không cần sửa code)</h1>
+        <p class="section-desc">Chạy <code>python scripts/serve.py</code> ở máy để lưu trực tiếp vào thư mục <code>data/</code>, hoặc tải file JSON để cập nhật lên GitHub.</p>
+      </div>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <button type="button" id="save-all-btn" class="btn btn-primary">Lưu thay đổi</button>
+        <button type="button" id="download-all-btn" class="btn btn-secondary">Tải file JSON</button>
+      </div>
+    </div>
+
+    <div class="admin-tabs">
+      <button type="button" class="admin-tab active" data-tab="pubs">Công bố khoa học (<span id="adm-pub-count">0</span>)</button>
+      <button type="button" class="admin-tab" data-tab="bibtex">Nhập nhanh từ BibTeX</button>
+      <button type="button" class="admin-tab" data-tab="profile">Hồ sơ, Chỉ số Scholar &amp; Tin mới</button>
+      <button type="button" class="admin-tab" data-tab="projects">Đề tài nghiên cứu</button>
+    </div>
+
+    <!-- Tab 1: Publications -->
+    <section class="admin-panel active" id="panel-pubs">
+      <div class="card" style="margin-bottom:20px;">
+        <h3 id="pub-form-heading">Thêm công bố mới</h3>
+        <form id="pub-form" class="form-grid">
+          <input type="hidden" id="pub-edit-idx" value="-1" />
+          <div class="field form-full">
+            <label for="f-title">Tiêu đề bài báo *</label>
+            <input id="f-title" required placeholder="VD: V-TrustFL: A validation-driven neuro-fuzzy..." />
+          </div>
+          <div class="field form-full">
+            <label for="f-authors">Danh sách tác giả (cách nhau bằng dấu phẩy) *</label>
+            <input id="f-authors" required placeholder="Vinh Thinh Le, Huan Thien Tran, Samia Bouzefrane" />
+          </div>
+          <div class="field">
+            <label for="f-venue">Tạp chí / Hội nghị *</label>
+            <input id="f-venue" required placeholder="IEEE Access, 13, 78875–78894" />
+          </div>
+          <div class="field">
+            <label for="f-publisher">Nhà xuất bản</label>
+            <input id="f-publisher" placeholder="IEEE / Elsevier / Springer / Wiley" />
+          </div>
+          <div class="field">
+            <label for="f-year">Năm xuất bản *</label>
+            <input id="f-year" type="number" required value="2026" min="1990" max="2035" />
+          </div>
+          <div class="field">
+            <label for="f-type">Loại hình</label>
+            <select id="f-type">
+              <option value="journal">Journal (Tạp chí)</option>
+              <option value="conference">Conference (Hội nghị)</option>
+              <option value="book-chapter">Book Chapter (Chương sách)</option>
+              <option value="preprint">Preprint</option>
+              <option value="thesis">Ph.D. Thesis</option>
+              <option value="artifact">Software / Artifact</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-role">Vai trò tác giả</label>
+            <select id="f-role">
+              <option value="first_and_corresponding">★ Tác giả đầu &amp; liên hệ (Main Author)</option>
+              <option value="first">★ Tác giả đầu (Main Author)</option>
+              <option value="sole">★ Tác giả duy nhất (Main Author)</option>
+              <option value="senior">Tác giả cuối / Hướng dẫn (Senior)</option>
+              <option value="coauthor">Đồng tác giả (Co-author)</option>
+            </select>
+          </div>
+          <div class="checkbox-row">
+            <input id="f-main" type="checkbox" checked />
+            <label for="f-main" style="margin:0; cursor:pointer;">★ Đánh dấu là Tác giả chính (Main Author)</label>
+          </div>
+          <div class="field">
+            <label for="f-doi">DOI (không cần https://doi.org/)</label>
+            <input id="f-doi" placeholder="10.1109/access.2026.1234567" />
+          </div>
+          <div class="field">
+            <label for="f-citations">Số trích dẫn</label>
+            <input id="f-citations" type="number" value="0" min="0" />
+          </div>
+          <div class="field form-full">
+            <label for="f-tags">Từ khóa (cách nhau bằng dấu phẩy)</label>
+            <input id="f-tags" placeholder="Federated Learning, Fog Computing, Security" />
+          </div>
+          <div class="form-full" style="display:flex; gap:10px;">
+            <button type="submit" class="btn btn-primary">Thêm / Cập nhật bài báo</button>
+            <button type="button" id="pub-cancel-edit" class="btn btn-ghost hidden">Hủy sửa</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="card">
+        <div class="card-header-inline">
+          <h3>Danh sách công bố hiện có</h3>
+          <input type="search" id="adm-pub-search" placeholder="Lọc nhanh..." style="padding:7px 12px; border-radius:8px; border:1px solid var(--border-strong); background:var(--bg); color:var(--ink);" />
+        </div>
+        <div id="adm-pub-list"></div>
+      </div>
+    </section>
+
+    <!-- Tab 2: BibTeX Importer -->
+    <section class="admin-panel" id="panel-bibtex">
+      <div class="card">
+        <h3>Nhập nhanh bài báo từ BibTeX (Google Scholar / IEEE / Springer / Elsevier)</h3>
+        <p class="section-desc" style="margin-bottom:14px;">Vào Google Scholar → chọn bài báo → bấm <strong>Export → BibTeX</strong> → dán nội dung vào ô bên dưới. Hệ thống tự nhận diện năm, tác giả, tạp chí, DOI và tự đánh dấu <strong>Tác giả chính</strong> nếu tên thầy đứng đầu!</p>
+        <div class="field">
+          <textarea id="bibtex-input" style="min-height:220px; font-family:var(--font-mono); font-size:0.84rem;" placeholder="@article{le2026example,&#10;  title={...},&#10;  author={Le, Vinh Thinh and ...},&#10;  journal={IEEE Access},&#10;  year={2026},&#10;  doi={10.1109/...}&#10;}"></textarea>
+        </div>
+        <div style="margin-top:14px; display:flex; gap:10px;">
+          <button type="button" id="import-bibtex-btn" class="btn btn-primary">Phân tích &amp; Thêm vào danh sách</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 3: Profile & Scholar Metrics -->
+    <section class="admin-panel" id="panel-profile">
+      <div class="card" style="margin-bottom:20px;">
+        <h3>Chỉ số Google Scholar</h3>
+        <div class="form-grid">
+          <div class="field">
+            <label for="m-cit">Tổng trích dẫn (Citations All)</label>
+            <input id="m-cit" type="number" />
+          </div>
+          <div class="field">
+            <label for="m-cit21">Trích dẫn gần đây (Since 2021)</label>
+            <input id="m-cit21" type="number" />
+          </div>
+          <div class="field">
+            <label for="m-h">h-index (All)</label>
+            <input id="m-h" type="number" />
+          </div>
+          <div class="field">
+            <label for="m-i10">i10-index (All)</label>
+            <input id="m-i10" type="number" />
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Thêm tin tức / cột mốc mới (Recent Highlights)</h3>
+        <div class="form-grid" style="margin-bottom:16px;">
+          <div class="field">
+            <label for="n-date">Thời gian (VD: 2026-08)</label>
+            <input id="n-date" placeholder="2026" />
+          </div>
+          <div class="field">
+            <label for="n-en">Nội dung tiếng Anh</label>
+            <input id="n-en" placeholder="Paper accepted in..." />
+          </div>
+          <div class="field form-full">
+            <label for="n-vi">Nội dung tiếng Việt</label>
+            <input id="n-vi" placeholder="Bài báo được chấp nhận đăng trên..." />
+          </div>
+          <div class="form-full">
+            <button type="button" id="add-news-btn" class="btn btn-primary btn-sm">+ Thêm tin mới</button>
+          </div>
+        </div>
+        <div id="adm-news-list"></div>
+      </div>
+    </section>
+
+    <!-- Tab 4: Projects -->
+    <section class="admin-panel" id="panel-projects">
+      <div class="card" style="margin-bottom:20px;">
+        <h3>Thêm đề tài nghiên cứu</h3>
+        <div class="form-grid">
+          <div class="field form-full">
+            <label for="p-title">Tên đề tài</label>
+            <input id="p-title" placeholder="VD: Federated Trust Models for Smart Cities" />
+          </div>
+          <div class="field">
+            <label for="p-period">Thời gian thực hiện</label>
+            <input id="p-period" placeholder="05/2026 – 05/2027" />
+          </div>
+          <div class="field">
+            <label for="p-level">Cấp đề tài</label>
+            <input id="p-level" value="Institutional" />
+          </div>
+          <div class="field">
+            <label for="p-role">Vai trò</label>
+            <input id="p-role" value="Principal Investigator" />
+          </div>
+          <div class="field">
+            <label for="p-result">Kết quả</label>
+            <input id="p-result" value="Good" />
+          </div>
+          <div class="form-full">
+            <button type="button" id="add-proj-btn" class="btn btn-primary btn-sm">+ Thêm đề tài</button>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Danh sách đề tài hiện có</h3>
+        <div id="adm-proj-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast"></div>
+  <script src="js/admin.js"></script>
+</body>
+</html>
