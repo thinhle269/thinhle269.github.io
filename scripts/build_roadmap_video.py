@@ -282,7 +282,7 @@ def render_frame(base_bg, avatar_sm, logo_im, scene, local_t, scene_dur, global_
 
     # Always show clean Impact KPI bar on the final milestone (or subtle progress bar on earlier stages)
     if m_idx == 4:
-        kpis = [("42", "Publications"), ("27", "Main Author"), ("407", "Citations"), ("8 / 8", "h-index / i10")]
+        kpis = [("42", "Publications"), ("29", "Main Author"), ("407", "Citations"), ("8 / 8", "h-index / i10")]
         kx = 110
         ky = card_bot - 90
         for val, lbl in kpis:
