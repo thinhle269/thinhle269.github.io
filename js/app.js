@@ -59,6 +59,7 @@ const I18N = {
     part_coauthor: "Part II — Co-authored & Supervised Works",
     role_first_and_corresponding: "★ Main Author (First & Corresponding)",
     role_first: "★ Main Author (First)",
+    role_corresponding: "★ Main Author (Corresponding)",
     role_sole: "★ Sole Author",
     role_senior: "Senior / Last Author",
     role_coauthor: "Co-author",
@@ -144,7 +145,8 @@ const I18N = {
     part_main_author: "Phần I — Tác giả chính (Tác giả đầu / Duy nhất / Liên hệ)",
     part_coauthor: "Phần II — Đồng tác giả & Hướng dẫn",
     role_first_and_corresponding: "★ Tác giả chính (Đầu & Liên hệ)",
-    role_first: "★ Tác giả chính",
+    role_first: "★ Tác giả chính (Tác giả đầu)",
+    role_corresponding: "★ Tác giả chính (Tác giả liên hệ)",
     role_sole: "★ Tác giả duy nhất",
     role_senior: "Tác giả cuối / Hướng dẫn",
     role_coauthor: "Đồng tác giả",
@@ -851,8 +853,13 @@ async function liveSyncFromScholarEcosystem(showFeedback = false) {
         }
 
         const authors = (w.authorships || []).map((a) => a.author && a.author.display_name).filter(Boolean);
-        const isMain = authors.length > 0 && isOwnerName(authors[0]);
-        const isCorr = (w.authorships || []).some((a) => isOwnerName(a.author && a.author.display_name) && a.is_corresponding);
+        const isFirst = authors.length > 0 && isOwnerName(authors[0]);
+        const corrIds = new Set((w.corresponding_author_ids || []).map((id) => String(id).split("/").pop()));
+        const isCorr = (w.authorships || []).some((a) => {
+          const aid = a.author && a.author.id ? String(a.author.id).split("/").pop() : "";
+          return isOwnerName(a.author && a.author.display_name) && (a.is_corresponding || corrIds.has(aid));
+        });
+        const isMain = isFirst || isCorr;
         const rawType = w.type || "article";
         const ptype =
           rawType === "conference-paper" ? "conference" :
@@ -871,7 +878,7 @@ async function liveSyncFromScholarEcosystem(showFeedback = false) {
           publisher: "",
           type: ptype,
           isMainAuthor: isMain,
-          authorRole: authors.length === 1 && isMain ? "sole" : isMain && isCorr ? "first_and_corresponding" : isMain ? "first" : "coauthor",
+          authorRole: authors.length === 1 && isFirst ? "sole" : isFirst && isCorr ? "first_and_corresponding" : isFirst ? "first" : isCorr ? "corresponding" : "coauthor",
           doi,
           url: doi ? `https://doi.org/${doi}` : "",
           scholarUrl: "",

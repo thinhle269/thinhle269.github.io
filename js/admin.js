@@ -243,9 +243,9 @@ async function initAdmin() {
     });
   });
 
-  // Auto-sync role -> checkbox
+  // Auto-sync role -> checkbox (First, Sole, or Corresponding = Main Author)
   document.getElementById("f-role").addEventListener("change", (e) => {
-    document.getElementById("f-main").checked = ["first_and_corresponding", "first", "sole"].includes(e.target.value);
+    document.getElementById("f-main").checked = ["first_and_corresponding", "first", "corresponding", "sole"].includes(e.target.value);
   });
 
   // Submit pub form
