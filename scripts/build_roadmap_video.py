@@ -30,7 +30,7 @@ AVATAR_PATH = ROOT / "assets" / "images" / "avatar.png"
 LOGO_PATH = ROOT / "assets" / "images" / "hcmute-fit.png"
 
 WIDTH, HEIGHT = 1280, 720
-FPS = 20
+FPS = 18
 SAMPLE_RATE = 24000
 VOICE = "vi-VN-HoaiMyNeural"
 PITCH = "-8Hz"
@@ -138,7 +138,7 @@ def load_font(name: str, size: int):
         "regular": ["segoeui.ttf", "arial.ttf"],
         "semibold": ["segoeuisb.ttf", "segoeuib.ttf", "arialbd.ttf"],
         "bold": ["segoeuib.ttf", "arialbd.ttf"],
-        "serif": ["georgiab.ttf", "georgia.ttf", "segoeuib.ttf"],
+        "serif": ["segoeuib.ttf", "arialbd.ttf", "segoeui.ttf"],
         "mono": ["consolab.ttf", "consola.ttf", "segoeui.ttf"],
     }
     for fname in candidates.get(name, ["segoeui.ttf"]):
