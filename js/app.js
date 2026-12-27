@@ -6,6 +6,7 @@
 const I18N = {
   en: {
     nav_about: "About",
+    nav_roadmap: "Roadmap",
     nav_research: "Research",
     nav_publications: "Publications",
     nav_projects: "Projects",
@@ -76,10 +77,24 @@ const I18N = {
     copied_bibtex: "BibTeX entry copied",
     contact_email: "Institutional Email",
     contact_office: "Institution & Address",
-    contact_ids: "Researcher Identifiers"
+    contact_ids: "Researcher Identifiers",
+    hint_3d_drag: "3D Network · Drag to orbit",
+    eyebrow_3d: "Interactive 3D Explorer",
+    heading_3d_galaxy: "3D Research & Publication Constellation",
+    desc_3d_galaxy: "Drag 360° to orbit, scroll to zoom, hover any node to inspect a paper, and click to jump directly to it below. Larger glowing nodes represent higher citations; emerald-ringed nodes mark Main Author works.",
+    legend_main: "Main Author",
+    eyebrow_roadmap: "Video Introduction · 2011–2026",
+    heading_roadmap: "Research & Publication Roadmap",
+    desc_roadmap: "A visual roadmap narrating Dr. Vinh Thinh Le's 15-year academic journey from foundational mobile cloud security and Ph.D. research at CNAM Paris to Zero-Trust Federated Learning and Smart City IoT.",
+    badge_voice: "Vietnamese Narration · Soft Warm Voice",
+    btn_sync_now: "Sync Now",
+    sync_checking: "⟳ Checking Scholar/OpenAlex...",
+    sync_up_to_date: "✓ Live Synced",
+    sync_found_new: (n) => `✓ Live Synced (+${n} new)`
   },
   vi: {
     nav_about: "Giới thiệu",
+    nav_roadmap: "Hành trình",
     nav_research: "Hướng nghiên cứu",
     nav_publications: "Công bố khoa học",
     nav_projects: "Đề tài & Nhóm",
@@ -150,7 +165,20 @@ const I18N = {
     copied_bibtex: "Đã sao chép mã BibTeX",
     contact_email: "Email công vụ",
     contact_office: "Đơn vị & Địa chỉ",
-    contact_ids: "Định danh nhà nghiên cứu"
+    contact_ids: "Định danh nhà nghiên cứu",
+    hint_3d_drag: "Mạng 3D · Kéo chuột để xoay",
+    eyebrow_3d: "Khám phá 3D tương tác",
+    heading_3d_galaxy: "Bản đồ 3D Công trình & Hướng nghiên cứu",
+    desc_3d_galaxy: "Kéo chuột xoay 360°, cuộn để phóng to/thu nhỏ, rê chuột lên từng nút để xem chi tiết và nhấn để nhảy thẳng tới bài báo bên dưới. Nút viền xanh ngọc đánh dấu công trình Tác giả chính.",
+    legend_main: "Tác giả chính",
+    eyebrow_roadmap: "Video giới thiệu · 2011–2026",
+    heading_roadmap: "Lộ trình Nghiên cứu & Xuất bản Khoa học",
+    desc_roadmap: "Clip giới thiệu trực quan dạng roadmap kể lại hành trình 15 năm nghiên cứu và công bố khoa học của TS. Lê Vĩnh Thịnh — từ nền tảng bảo mật di động tại CNAM Paris đến Học liên kết Zero-Trust và Đô thị thông minh.",
+    badge_voice: "Thuyết minh giọng nữ trầm nhẹ nhàng",
+    btn_sync_now: "Đồng bộ ngay",
+    sync_checking: "⟳ Đang kiểm tra bài mới...",
+    sync_up_to_date: "✓ Đã đồng bộ mới nhất",
+    sync_found_new: (n) => `✓ Đã cập nhật (+${n} bài mới)`
   }
 };
 
@@ -250,7 +278,7 @@ function renderProfile() {
   document.getElementById("nav-name").textContent = state.lang === "vi" && p.vietnameseName ? p.vietnameseName : p.name;
   document.getElementById("hero-name").textContent = displayName;
   document.getElementById("hero-title").textContent = pick(p.title);
-  document.getElementById("hero-affiliation").textContent = `${pick(p.faculty)} · HCMUTE`;
+  document.getElementById("hero-affiliation").textContent = `${pick(p.faculty)} · fit.hcmute.edu.vn`;
   document.getElementById("hero-org").textContent = `${pick(p.department)}, ${pick(p.university)}`;
   document.getElementById("hero-email-text").textContent = p.email;
   document.getElementById("hero-avatar").src = p.avatar;
@@ -327,7 +355,7 @@ function renderProfile() {
   `;
 
   document.getElementById("footer-copy").textContent =
-    `© ${new Date().getFullYear()} ${p.name} · ${pick(p.faculty)}, HCMUTE.`;
+    `© ${new Date().getFullYear()} ${p.name} · ${pick(p.faculty)} (fit.hcmute.edu.vn).`;
 }
 
 function isOwnerName(authorStr) {
@@ -573,8 +601,12 @@ function renderProjects() {
   `).join("");
 
   document.getElementById("books-list").innerHTML = (data.books || []).map((b) => `
-    <div class="book-item">
-      <div class="book-spine">ISBN</div>
+    <div class="book-3d-stage">
+      <div class="book-3d-cover" aria-hidden="true">
+        <span class="book-3d-tag">HCMUTE · MCC</span>
+        <span class="book-3d-name">${escapeHtml(b.title)}</span>
+        <span class="book-3d-author">${escapeHtml(b.authors || "Dr. Vinh Thinh Le")}</span>
+      </div>
       <div>
         <div class="book-title">${escapeHtml(b.title)}</div>
         <div class="book-sub">${escapeHtml(pick(b.subtitle))}</div>
@@ -628,6 +660,9 @@ function renderAll() {
   renderPublications();
   renderProjects();
   renderTeaching();
+  if (window.Academic3D) {
+    window.Academic3D.init((state.data.publications && state.data.publications.publications) || []);
+  }
 }
 
 function bindEvents() {
@@ -721,9 +756,166 @@ function bindEvents() {
   });
 }
 
+function formatTime(sec) {
+  const s = Math.max(0, Math.floor(sec || 0));
+  const m = Math.floor(s / 60);
+  const r = s % 60;
+  return `${m}:${String(r).padStart(2, "0")}`;
+}
+
+async function initRoadmapVideo() {
+  const video = document.getElementById("roadmap-video");
+  const chaptersEl = document.getElementById("roadmap-chapters");
+  if (!video || !chaptersEl) return;
+
+  try {
+    const res = await fetch("assets/media/roadmap-chapters.json");
+    if (!res.ok) return;
+    const data = await res.json();
+    const chapters = data.chapters || [];
+    chaptersEl.innerHTML = chapters.map((ch, idx) => `
+      <button type="button" class="chapter-btn ${idx === 0 ? "active" : ""}" data-start="${ch.start}" data-idx="${idx}">
+        <span class="chapter-time">${formatTime(ch.start)}</span>
+        <span class="chapter-label">${escapeHtml(ch.short)}</span>
+        <span class="chapter-sub">${escapeHtml(ch.title)}</span>
+      </button>
+    `).join("");
+
+    const btns = [...chaptersEl.querySelectorAll(".chapter-btn")];
+    btns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const start = parseFloat(btn.dataset.start) || 0;
+        video.currentTime = start;
+        video.play().catch(() => {});
+      });
+    });
+
+    video.addEventListener("timeupdate", () => {
+      const ct = video.currentTime;
+      let active = 0;
+      for (let i = 0; i < chapters.length; i++) {
+        if (ct >= chapters[i].start - 0.15) active = i;
+      }
+      btns.forEach((b, i) => b.classList.toggle("active", i === active));
+    });
+  } catch {
+    // Chapters optional
+  }
+}
+
+function normTitleKey(str) {
+  return String(str || "").toLowerCase().replace(/[^a-z0-9]+/g, "");
+}
+
+async function liveSyncFromScholarEcosystem(showFeedback = false) {
+  const badge = document.getElementById("live-sync-badge");
+  if (badge) badge.textContent = t("sync_checking");
+
+  const authorIds = ["A5080434649", "A5135671190"];
+  const pubs = (state.data.publications && state.data.publications.publications) || [];
+  const byDoi = new Map(pubs.filter((p) => p.doi).map((p) => [p.doi.toLowerCase(), p]));
+  const byTitle = new Map(pubs.map((p) => [normTitleKey(p.title), p]));
+
+  let added = 0;
+  let updated = 0;
+
+  try {
+    const responses = await Promise.all(
+      authorIds.map((id) =>
+        fetch(`https://api.openalex.org/works?filter=author.id:${id}&per-page=100&sort=publication_year:desc`)
+          .then((r) => (r.ok ? r.json() : { results: [] }))
+          .catch(() => ({ results: [] }))
+      )
+    );
+
+    for (const res of responses) {
+      for (const w of res.results || []) {
+        const title = (w.title || "").trim();
+        if (!title) continue;
+        const doi = (w.doi || "").replace(/^https?:\/\/doi\.org\//i, "");
+        const doiKey = doi.toLowerCase();
+        const tKey = normTitleKey(title);
+
+        let existing = (doiKey && byDoi.get(doiKey)) || byTitle.get(tKey);
+        if (!existing && tKey.length > 24) {
+          for (const [ek, ep] of byTitle.entries()) {
+            if (tKey.startsWith(ek.slice(0, 30)) || ek.startsWith(tKey.slice(0, 30))) {
+              existing = ep;
+              break;
+            }
+          }
+        }
+
+        if (existing) {
+          if ((w.cited_by_count || 0) > (existing.citations || 0)) {
+            existing.citations = w.cited_by_count;
+            updated++;
+          }
+          continue;
+        }
+
+        const authors = (w.authorships || []).map((a) => a.author && a.author.display_name).filter(Boolean);
+        const isMain = authors.length > 0 && isOwnerName(authors[0]);
+        const isCorr = (w.authorships || []).some((a) => isOwnerName(a.author && a.author.display_name) && a.is_corresponding);
+        const rawType = w.type || "article";
+        const ptype =
+          rawType === "conference-paper" ? "conference" :
+          rawType === "dissertation" ? "thesis" :
+          rawType === "preprint" ? "preprint" :
+          rawType === "software" ? "artifact" : "journal";
+        const year = w.publication_year || new Date().getFullYear();
+        const venue = (w.primary_location && w.primary_location.source && w.primary_location.source.display_name) || "";
+
+        const newPub = {
+          id: `live-${year}-${tKey.slice(0, 20)}`,
+          year,
+          title,
+          authors,
+          venue,
+          publisher: "",
+          type: ptype,
+          isMainAuthor: isMain,
+          authorRole: authors.length === 1 && isMain ? "sole" : isMain && isCorr ? "first_and_corresponding" : isMain ? "first" : "coauthor",
+          doi,
+          url: doi ? `https://doi.org/${doi}` : "",
+          scholarUrl: "",
+          citations: w.cited_by_count || 0,
+          tags: ["Auto-Synced"]
+        };
+
+        pubs.push(newPub);
+        if (doiKey) byDoi.set(doiKey, newPub);
+        byTitle.set(tKey, newPub);
+        added++;
+      }
+    }
+
+    if (added > 0 || updated > 0) {
+      pubs.sort((a, b) => b.year - a.year || Number(b.isMainAuthor) - Number(a.isMainAuthor));
+      renderAll();
+    }
+
+    if (badge) {
+      badge.className = "badge badge-main";
+      badge.textContent = added > 0 ? I18N[state.lang].sync_found_new(added) : t("sync_up_to_date");
+    }
+    if (showFeedback) {
+      showToast(added > 0 ? I18N[state.lang].sync_found_new(added) : t("sync_up_to_date"));
+    }
+  } catch {
+    if (badge) badge.textContent = "Synced (Cached)";
+  }
+}
+
 async function init() {
   applyTheme(state.theme);
   bindEvents();
+  initRoadmapVideo();
+
+  const syncBtn = document.getElementById("live-sync-btn");
+  if (syncBtn) {
+    syncBtn.addEventListener("click", () => liveSyncFromScholarEcosystem(true));
+  }
 
   try {
     const [profile, publications, projects, teaching] = await Promise.all([
@@ -734,6 +926,8 @@ async function init() {
     ]);
     state.data = { profile, publications, projects, teaching };
     renderAll();
+    // Dynamically check for newly indexed publications in the background
+    liveSyncFromScholarEcosystem(false);
   } catch (err) {
     console.error("Failed to load site data:", err);
     document.getElementById("publications-container").innerHTML =
