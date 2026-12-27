@@ -133,14 +133,20 @@ def fetch_openalex():
                 continue
             year = w.get("publication_year") or datetime.date.today().year
             authors = [a["author"]["display_name"] for a in w.get("authorships", [])]
-            is_main = bool(authors and is_owner(authors[0]))
+            is_first = bool(authors and is_owner(authors[0]))
+            corr_ids = {str(cid).split("/")[-1] for cid in (w.get("corresponding_author_ids") or [])}
             is_corr = any(
-                is_owner(a["author"]["display_name"]) and a.get("is_corresponding")
+                is_owner(a["author"]["display_name"]) and (
+                    a.get("is_corresponding") or str(a["author"].get("id", "")).split("/")[-1] in corr_ids
+                )
                 for a in w.get("authorships", [])
             )
-            role = "sole" if (len(authors) == 1 and is_main) else (
-                "first_and_corresponding" if (is_main and is_corr) else (
-                    "first" if is_main else "coauthor"
+            is_main = is_first or is_corr
+            role = "sole" if (len(authors) == 1 and is_first) else (
+                "first_and_corresponding" if (is_first and is_corr) else (
+                    "first" if is_first else (
+                        "corresponding" if is_corr else "coauthor"
+                    )
                 )
             )
             raw_type = w.get("type", "article")
