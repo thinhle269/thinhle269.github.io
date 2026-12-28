@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-27",
+  "lastSynced": "2026-12-28",
   "source": "Google Scholar (06yen7sAAAAJ) + ORCID (0000-0001-5951-096X) + OpenAlex + CrossRef",
   "ownerNamePatterns": [
     "Thinh Le Vinh",
@@ -15,7 +15,11 @@
       "id": "v-trustfl-2026",
       "year": 2026,
       "title": "V-TrustFL: A validation-driven neuro-fuzzy federated learning framework for zero-trust continuous mobile authentication",
-      "authors": ["Vinh Thinh Le", "Lap Duy Le", "Samia Bouzefrane"],
+      "authors": [
+        "Vinh Thinh Le",
+        "Lap Duy Le",
+        "Samia Bouzefrane"
+      ],
       "venue": "Neurocomputing, 135817",
       "publisher": "Elsevier",
       "type": "journal",
@@ -26,13 +30,23 @@
       "codeUrl": "https://github.com/thinhle269/V-TrustFL",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:yqoGN6RLRZoC",
       "citations": 0,
-      "tags": ["Federated Learning", "Zero-Trust", "Neuro-Fuzzy", "Authentication"]
+      "tags": [
+        "Federated Learning",
+        "Zero-Trust",
+        "Neuro-Fuzzy",
+        "Authentication"
+      ]
     },
     {
       "id": "traftrust-fed-2026",
       "year": 2026,
       "title": "TrafTrust-Fed: Traffic-Trust Federated Learning with Fuzzy Inference",
-      "authors": ["Thinh Vinh Le", "Duy Le", "Huan T. Tran", "Samia Bouzefrane"],
+      "authors": [
+        "Thinh Vinh Le",
+        "Duy Le",
+        "Huan T. Tran",
+        "Samia Bouzefrane"
+      ],
       "venue": "IET Intelligent Transport Systems, 20(1), e70234",
       "publisher": "Wiley",
       "type": "journal",
@@ -42,14 +56,22 @@
       "url": "https://doi.org/10.1049/itr2.70234",
       "codeUrl": "https://github.com/thinhle269/TrafTrust-Fed",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:fFSKOagxvKUC",
-      "citations": 1,
-      "tags": ["Federated Learning", "Smart Traffic", "Trust", "Fuzzy Inference"]
+      "citations": 2,
+      "tags": [
+        "Federated Learning",
+        "Smart Traffic",
+        "Trust",
+        "Fuzzy Inference"
+      ]
     },
     {
       "id": "burstguard-2026",
       "year": 2026,
       "title": "BurstGuard: Defending Federated Mobile-Traffic Forecasting against Burst-Triggered Backdoors under Secure Aggregation",
-      "authors": ["Vinh Thinh Le", "Tran Thanh Lam Nguyen"],
+      "authors": [
+        "Vinh Thinh Le",
+        "Tran Thanh Lam Nguyen"
+      ],
       "venue": "Research Square (Preprint)",
       "publisher": "Research Square",
       "type": "preprint",
@@ -59,93 +81,20 @@
       "url": "https://doi.org/10.21203/rs.3.rs-11534629/v1",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:LhH-TYMQEocC",
       "citations": 0,
-      "tags": ["Federated Learning", "Backdoor Defense", "Secure Aggregation"]
-    },
-    {
-      "id": "interlaced-dense-sparse-2026",
-      "year": 2026,
-      "title": "A lightweight perceptron of interlaced dense-sparse spatial patterns for image classification",
-      "authors": ["Thanh Tuan Nguyen", "Ket Dong Vu", "Hoang Anh Pham", "Thinh Vinh Le", "Hoai Nam Vu", "Thanh Phuong Nguyen"],
-      "venue": "Pattern Analysis and Applications, 29(4), 224",
-      "publisher": "Springer",
-      "type": "journal",
-      "isMainAuthor": false,
-      "authorRole": "coauthor",
-      "doi": "10.1007/s10044-026-01787-9",
-      "url": "https://doi.org/10.1007/s10044-026-01787-9",
-      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:r_AWSJRzSzQC",
-      "citations": 0,
-      "tags": ["Computer Vision", "Lightweight Networks"]
-    },
-    {
-      "id": "boosting-cnn-srap-2026",
-      "year": 2026,
-      "title": "Boosting Lightweight CNN-Based Networks Via Selective Residual Attentive Patterns for Image Recognition",
-      "authors": ["Thanh Tuan Nguyen", "Hoang Anh Pham", "Thinh Vinh Le", "Thanh Phuong Nguyen"],
-      "venue": "IEEE Access",
-      "publisher": "IEEE",
-      "type": "journal",
-      "isMainAuthor": false,
-      "authorRole": "coauthor",
-      "doi": "10.1109/access.2026.3717657",
-      "url": "https://doi.org/10.1109/access.2026.3717657",
-      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:KbBQZpvPDL4C",
-      "citations": 2,
-      "tags": ["Deep Learning", "Image Recognition", "Lightweight CNN"]
-    },
-    {
-      "id": "lightweight-mrcp-2026",
-      "year": 2026,
-      "title": "Lightweight moment-residual-coherent patterns for image recognition",
-      "authors": ["Thanh Tuan Nguyen", "Hoang Anh Pham", "Thanh Phuong Nguyen", "Thinh Vinh Le", "Hoai Nam Vu", "Van-Dung Hoang"],
-      "venue": "Pattern Recognition Letters",
-      "publisher": "Elsevier",
-      "type": "journal",
-      "isMainAuthor": false,
-      "authorRole": "coauthor",
-      "doi": "10.1016/j.patrec.2026.03.017",
-      "url": "https://doi.org/10.1016/j.patrec.2026.03.017",
-      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:yFnVuubrUp4C",
-      "citations": 3,
-      "tags": ["Computer Vision", "Pattern Recognition"]
-    },
-    {
-      "id": "stretched-spatial-jit-2026",
-      "year": 2026,
-      "title": "Lightweight feature extraction based on stretched spatial information for image classification",
-      "authors": ["Ket Dong Vu", "Thanh Tuan Nguyen", "Hoai Nam Vu", "Hoang Anh Pham", "Thinh Le Vinh", "Thanh Phuong Nguyen"],
-      "venue": "Journal of Information and Telecommunication",
-      "publisher": "Taylor & Francis",
-      "type": "journal",
-      "isMainAuthor": false,
-      "authorRole": "coauthor",
-      "doi": "10.1080/24751839.2026.2778909",
-      "url": "https://doi.org/10.1080/24751839.2026.2778909",
-      "scholarUrl": "",
-      "citations": 0,
-      "tags": ["Image Classification", "Feature Extraction"]
-    },
-    {
-      "id": "adaptive-mfa-survey-2026",
-      "year": 2026,
-      "title": "Adaptive Multi-Factor Authentication With Federated and Temporal Learning: A Survey",
-      "authors": ["Trung Kien Pham", "Tan Kien Le", "Vinh Thinh Le"],
-      "venue": "Journal of Technical Education Science (Online First: 08/05/2026)",
-      "publisher": "HCMUTE",
-      "type": "journal",
-      "isMainAuthor": false,
-      "authorRole": "senior",
-      "doi": "10.54644/jte.2026.2075",
-      "url": "https://doi.org/10.54644/jte.2026.2075",
-      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:3htObqc8RwsC",
-      "citations": 0,
-      "tags": ["MFA", "Federated Learning", "Survey", "Security"]
+      "tags": [
+        "Federated Learning",
+        "Backdoor Defense",
+        "Secure Aggregation"
+      ]
     },
     {
       "id": "lossless-privacy-iwis-2026",
       "year": 2026,
       "title": "Lossless Privacy for Federated Security: Homomorphically-Encrypted Federated Learning Across IoT Intrusion Detection, Keystroke Dynamics, and Risk-Based Authentication",
-      "authors": ["Thanh Van Nguyen", "Vinh Thinh Le"],
+      "authors": [
+        "Thanh Van Nguyen",
+        "Vinh Thinh Le"
+      ],
       "venue": "2026 International Workshop on Intelligent Systems (IWIS), pp. 1–6",
       "publisher": "IEEE",
       "type": "conference",
@@ -156,13 +105,20 @@
       "codeUrl": "https://github.com/thinhle269/Lossless-Privacy-for-Federated-Security",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:yMeIxYmEMEAC",
       "citations": 0,
-      "tags": ["Homomorphic Encryption", "Federated Learning", "IoT Security"]
+      "tags": [
+        "Homomorphic Encryption",
+        "Federated Learning",
+        "IoT Security"
+      ]
     },
     {
       "id": "fuzzy-fl-insider-gtsd-2026",
       "year": 2026,
       "title": "A Fuzzy-Federated Learning Framework for Privacy-Preserving Insider Threat Detection in Enterprise Systems",
-      "authors": ["Nguyen Thanh Phong", "Vinh Thinh Le"],
+      "authors": [
+        "Nguyen Thanh Phong",
+        "Vinh Thinh Le"
+      ],
       "venue": "2026 8th International Conference on Green Technology and Sustainable Development (GTSD)",
       "publisher": "IEEE",
       "type": "conference",
@@ -172,13 +128,19 @@
       "url": "https://doi.org/10.1109/gtsd70918.2026.11722447",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:HeT0ZceujKMC",
       "citations": 0,
-      "tags": ["Insider Threat", "Federated Learning", "Fuzzy Logic"]
+      "tags": [
+        "Insider Threat",
+        "Federated Learning",
+        "Fuzzy Logic"
+      ]
     },
     {
       "id": "zenodo-dyz-2026",
       "year": 2026,
       "title": "DyZ",
-      "authors": ["Thinh Le Vinh"],
+      "authors": [
+        "Thinh Le Vinh"
+      ],
       "venue": "Zenodo Open Research Repository",
       "publisher": "CERN / Zenodo",
       "type": "artifact",
@@ -188,13 +150,20 @@
       "url": "https://doi.org/10.5281/zenodo.23204374",
       "scholarUrl": "",
       "citations": 0,
-      "tags": ["Research Artifact"]
+      "tags": [
+        "Research Artifact"
+      ]
     },
     {
       "id": "zenodo-jailbreak-2026",
       "year": 2026,
       "title": "Artifact for: Multi-turn jailbreak factorial ablation",
-      "authors": ["Thinh Le Vinh", "Ha Xuan Son", "Nguyen Ngoc Phien", "Tung Q. Nguyen"],
+      "authors": [
+        "Thinh Le Vinh",
+        "Ha Xuan Son",
+        "Nguyen Ngoc Phien",
+        "Tung Q. Nguyen"
+      ],
       "venue": "Zenodo Software Artifact",
       "publisher": "CERN / Zenodo",
       "type": "artifact",
@@ -204,13 +173,21 @@
       "url": "https://doi.org/10.5281/zenodo.23063288",
       "scholarUrl": "",
       "citations": 0,
-      "tags": ["AI Security", "Artifact"]
+      "tags": [
+        "AI Security",
+        "Artifact"
+      ]
     },
     {
       "id": "zenodo-dp-telemetry-2026",
       "year": 2026,
       "title": "Artifact for: DP telemetry, composition error and detection floor",
-      "authors": ["Thinh Le Vinh", "Ha Xuan Son", "Nguyen Ngoc Phien", "Tung Q. Nguyen"],
+      "authors": [
+        "Thinh Le Vinh",
+        "Ha Xuan Son",
+        "Nguyen Ngoc Phien",
+        "Tung Q. Nguyen"
+      ],
       "venue": "Zenodo Software Artifact",
       "publisher": "CERN / Zenodo",
       "type": "artifact",
@@ -220,13 +197,21 @@
       "url": "https://doi.org/10.5281/zenodo.23063354",
       "scholarUrl": "",
       "citations": 0,
-      "tags": ["Differential Privacy", "Artifact"]
+      "tags": [
+        "Differential Privacy",
+        "Artifact"
+      ]
     },
     {
       "id": "zenodo-alert-triage-2026",
       "year": 2026,
       "title": "Artifact for: A failed repair of an alert-triage benchmark",
-      "authors": ["Thinh Le Vinh", "Ha Xuan Son", "Nguyen Ngoc Phien", "Tung Q. Nguyen"],
+      "authors": [
+        "Thinh Le Vinh",
+        "Ha Xuan Son",
+        "Nguyen Ngoc Phien",
+        "Tung Q. Nguyen"
+      ],
       "venue": "Zenodo Software Artifact",
       "publisher": "CERN / Zenodo",
       "type": "artifact",
@@ -236,13 +221,149 @@
       "url": "https://doi.org/10.5281/zenodo.23063370",
       "scholarUrl": "",
       "citations": 0,
-      "tags": ["Security Benchmark", "Artifact"]
+      "tags": [
+        "Security Benchmark",
+        "Artifact"
+      ]
+    },
+    {
+      "id": "interlaced-dense-sparse-2026",
+      "year": 2026,
+      "title": "A lightweight perceptron of interlaced dense-sparse spatial patterns for image classification",
+      "authors": [
+        "Thanh Tuan Nguyen",
+        "Ket Dong Vu",
+        "Hoang Anh Pham",
+        "Thinh Vinh Le",
+        "Hoai Nam Vu",
+        "Thanh Phuong Nguyen"
+      ],
+      "venue": "Pattern Analysis and Applications, 29(4), 224",
+      "publisher": "Springer",
+      "type": "journal",
+      "isMainAuthor": false,
+      "authorRole": "coauthor",
+      "doi": "10.1007/s10044-026-01787-9",
+      "url": "https://doi.org/10.1007/s10044-026-01787-9",
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:r_AWSJRzSzQC",
+      "citations": 0,
+      "tags": [
+        "Computer Vision",
+        "Lightweight Networks"
+      ]
+    },
+    {
+      "id": "boosting-cnn-srap-2026",
+      "year": 2026,
+      "title": "Boosting Lightweight CNN-Based Networks Via Selective Residual Attentive Patterns for Image Recognition",
+      "authors": [
+        "Thanh Tuan Nguyen",
+        "Hoang Anh Pham",
+        "Thinh Vinh Le",
+        "Thanh Phuong Nguyen"
+      ],
+      "venue": "IEEE Access",
+      "publisher": "IEEE",
+      "type": "journal",
+      "isMainAuthor": false,
+      "authorRole": "coauthor",
+      "doi": "10.1109/access.2026.3717657",
+      "url": "https://doi.org/10.1109/access.2026.3717657",
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:KbBQZpvPDL4C",
+      "citations": 3,
+      "tags": [
+        "Deep Learning",
+        "Image Recognition",
+        "Lightweight CNN"
+      ]
+    },
+    {
+      "id": "lightweight-mrcp-2026",
+      "year": 2026,
+      "title": "Lightweight moment-residual-coherent patterns for image recognition",
+      "authors": [
+        "Thanh Tuan Nguyen",
+        "Hoang Anh Pham",
+        "Thanh Phuong Nguyen",
+        "Thinh Vinh Le",
+        "Hoai Nam Vu",
+        "Van-Dung Hoang"
+      ],
+      "venue": "Pattern Recognition Letters",
+      "publisher": "Elsevier",
+      "type": "journal",
+      "isMainAuthor": false,
+      "authorRole": "coauthor",
+      "doi": "10.1016/j.patrec.2026.03.017",
+      "url": "https://doi.org/10.1016/j.patrec.2026.03.017",
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:yFnVuubrUp4C",
+      "citations": 4,
+      "tags": [
+        "Computer Vision",
+        "Pattern Recognition"
+      ]
+    },
+    {
+      "id": "stretched-spatial-jit-2026",
+      "year": 2026,
+      "title": "Lightweight feature extraction based on stretched spatial information for image classification",
+      "authors": [
+        "Ket Dong Vu",
+        "Thanh Tuan Nguyen",
+        "Hoai Nam Vu",
+        "Hoang Anh Pham",
+        "Thinh Le Vinh",
+        "Thanh Phuong Nguyen"
+      ],
+      "venue": "Journal of Information and Telecommunication",
+      "publisher": "Taylor & Francis",
+      "type": "journal",
+      "isMainAuthor": false,
+      "authorRole": "coauthor",
+      "doi": "10.1080/24751839.2026.2778909",
+      "url": "https://doi.org/10.1080/24751839.2026.2778909",
+      "scholarUrl": "",
+      "citations": 0,
+      "tags": [
+        "Image Classification",
+        "Feature Extraction"
+      ]
+    },
+    {
+      "id": "adaptive-mfa-survey-2026",
+      "year": 2026,
+      "title": "Adaptive Multi-Factor Authentication With Federated and Temporal Learning: A Survey",
+      "authors": [
+        "Trung Kien Pham",
+        "Tan Kien Le",
+        "Vinh Thinh Le"
+      ],
+      "venue": "Journal of Technical Education Science (Online First: 08/05/2026)",
+      "publisher": "HCMUTE",
+      "type": "journal",
+      "isMainAuthor": false,
+      "authorRole": "senior",
+      "doi": "10.54644/jte.2026.2075",
+      "url": "https://doi.org/10.54644/jte.2026.2075",
+      "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:3htObqc8RwsC",
+      "citations": 0,
+      "tags": [
+        "MFA",
+        "Federated Learning",
+        "Survey",
+        "Security"
+      ]
     },
     {
       "id": "fl-trust-fuzzy-fog-2025",
       "year": 2025,
       "title": "Federated Learning-Based Trust Evaluation With Fuzzy Logic for Privacy and Robustness in Fog Computing",
-      "authors": ["Thinh Le Vinh", "Huan Thien Tran", "Huyen Trang Phan", "Samia Bouzefrane"],
+      "authors": [
+        "Thinh Le Vinh",
+        "Huan Thien Tran",
+        "Huyen Trang Phan",
+        "Samia Bouzefrane"
+      ],
       "venue": "IEEE Access",
       "publisher": "IEEE",
       "type": "journal",
@@ -252,13 +373,22 @@
       "url": "https://doi.org/10.1109/access.2025.3596093",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:cWzG1nlazyYC",
       "citations": 17,
-      "tags": ["Federated Learning", "Fog Computing", "Trust", "Fuzzy Logic"]
+      "tags": [
+        "Federated Learning",
+        "Fog Computing",
+        "Trust",
+        "Fuzzy Logic"
+      ]
     },
     {
       "id": "pta-he-mobile-2025",
       "year": 2025,
       "title": "Enhancing Property-Based Token Attestation With Homomorphic Encryption (PTA-HE) for Secure Mobile Computing",
-      "authors": ["Thinh Le Vinh", "Huan Thien Tran", "Samia Bouzefrane"],
+      "authors": [
+        "Thinh Le Vinh",
+        "Huan Thien Tran",
+        "Samia Bouzefrane"
+      ],
       "venue": "IEEE Access, 13, 78875–78894",
       "publisher": "IEEE",
       "type": "journal",
@@ -269,13 +399,21 @@
       "codeUrl": "https://github.com/thinhle269/PTA_HE_Python_Scyther",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:4vMrXwiscB8C",
       "citations": 1,
-      "tags": ["Homomorphic Encryption", "Attestation", "Mobile Security"]
+      "tags": [
+        "Homomorphic Encryption",
+        "Attestation",
+        "Mobile Security"
+      ]
     },
     {
       "id": "wifi-cloud-theory-2025",
       "year": 2025,
       "title": "Trusted Service by Enhancing Wi-Fi Service Quality Assessment with User Feedback Integration: A Cloud Theory-Based Approach",
-      "authors": ["Thinh Vinh Le", "Huan Thien Tran", "Samia Bouzefrane"],
+      "authors": [
+        "Thinh Vinh Le",
+        "Huan Thien Tran",
+        "Samia Bouzefrane"
+      ],
       "venue": "Vietnam Journal of Computer Science, 12(01), 37–62",
       "publisher": "World Scientific",
       "type": "journal",
@@ -285,13 +423,19 @@
       "url": "https://doi.org/10.1142/s2196888824500179",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:XvxMoLDsR5gC",
       "citations": 2,
-      "tags": ["Cloud Theory", "Trust", "Wi-Fi QoS"]
+      "tags": [
+        "Cloud Theory",
+        "Trust",
+        "Wi-Fi QoS"
+      ]
     },
     {
       "id": "federated-trust-auth-2025",
       "year": 2025,
       "title": "Federated Trust-Based Authentication for Secure Mobile Cloud Access",
-      "authors": ["Le Vinh Thinh"],
+      "authors": [
+        "Le Vinh Thinh"
+      ],
       "venue": "Journal of Science and Technology on Information Security, (1), 88–104",
       "publisher": "Information Security Journal (VGISC)",
       "type": "journal",
@@ -301,13 +445,22 @@
       "url": "https://doi.org/10.54654/isj.v1i24.1113",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:mNrWkgRL2YcC",
       "citations": 2,
-      "tags": ["Mobile Cloud", "Authentication", "Trust"]
+      "tags": [
+        "Mobile Cloud",
+        "Authentication",
+        "Trust"
+      ]
     },
     {
       "id": "enhanced-mobilenets-mapr-2025",
       "year": 2025,
       "title": "Enhanced MobileNets via Augmentation of Filtering-based Features",
-      "authors": ["Cong Quoc Tran", "Thanh Tuan Nguyen", "Thinh Vinh Le", "Thanh Phuong Nguyen"],
+      "authors": [
+        "Cong Quoc Tran",
+        "Thanh Tuan Nguyen",
+        "Thinh Vinh Le",
+        "Thanh Phuong Nguyen"
+      ],
       "venue": "2025 International Conference on Multimedia Analysis and Pattern Recognition (MAPR), pp. 1–6",
       "publisher": "IEEE",
       "type": "conference",
@@ -316,14 +469,24 @@
       "doi": "10.1109/mapr67746.2025.11133942",
       "url": "https://doi.org/10.1109/mapr67746.2025.11133942",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:HtS1dXgVpQUC",
-      "citations": 5,
-      "tags": ["MobileNets", "Computer Vision"]
+      "citations": 6,
+      "tags": [
+        "MobileNets",
+        "Computer Vision"
+      ]
     },
     {
       "id": "spread-learned-tick-2025",
       "year": 2025,
       "title": "Spread-Learned Spatial Features to Improve Tick-Shape Networks",
-      "authors": ["Canh Ngoc Hoang", "Thanh Phuong Nguyen", "Hoang Anh Pham", "Thinh Vinh Le", "Thi-The Phan", "Thanh Tuan Nguyen"],
+      "authors": [
+        "Canh Ngoc Hoang",
+        "Thanh Phuong Nguyen",
+        "Hoang Anh Pham",
+        "Thinh Vinh Le",
+        "Thi-The Phan",
+        "Thanh Tuan Nguyen"
+      ],
       "venue": "International Conference on Multi-disciplinary Trends in Artificial Intelligence (MIWAI), LNCS, pp. 116–129",
       "publisher": "Springer",
       "type": "book-chapter",
@@ -333,13 +496,20 @@
       "url": "https://doi.org/10.1007/978-981-95-4957-3_10",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:bKqednn6t2AC",
       "citations": 3,
-      "tags": ["Deep Learning", "Spatial Features"]
+      "tags": [
+        "Deep Learning",
+        "Spatial Features"
+      ]
     },
     {
       "id": "dtos-sn-cs-2024",
       "year": 2024,
       "title": "Dynamic Traffic Optimization in Smart Cities (DTOS): Integrating OpenStreetMap, IoT, and Fog Computing",
-      "authors": ["Thinh Vinh Le", "Huan Thien Tran", "Duy L. Le"],
+      "authors": [
+        "Thinh Vinh Le",
+        "Huan Thien Tran",
+        "Duy L. Le"
+      ],
       "venue": "SN Computer Science, 5(7), 823",
       "publisher": "Springer",
       "type": "journal",
@@ -349,13 +519,22 @@
       "url": "https://doi.org/10.1007/s42979-024-03176-7",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:anf4URPfarAC",
       "citations": 16,
-      "tags": ["Smart City", "IoT", "Fog Computing", "Traffic Optimization"]
+      "tags": [
+        "Smart City",
+        "IoT",
+        "Fog Computing",
+        "Traffic Optimization"
+      ]
     },
     {
       "id": "itevac-jit-2024",
       "year": 2024,
       "title": "iTEVAC: an enhanced trusted evacuation system leveraging fog computing and IoT",
-      "authors": ["Thinh Vinh Le", "Huan Thien Tran", "Samia Bouzefrane"],
+      "authors": [
+        "Thinh Vinh Le",
+        "Huan Thien Tran",
+        "Samia Bouzefrane"
+      ],
       "venue": "Journal of Information and Telecommunication, 8(4), 417–451",
       "publisher": "Taylor & Francis",
       "type": "journal",
@@ -365,13 +544,20 @@
       "url": "https://doi.org/10.1080/24751839.2024.2306787",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:DUooU5lO8OsC",
       "citations": 8,
-      "tags": ["Evacuation System", "Fog Computing", "IoT", "Trust"]
+      "tags": [
+        "Evacuation System",
+        "Fog Computing",
+        "IoT",
+        "Trust"
+      ]
     },
     {
       "id": "paradigms-security-verification-2024",
       "year": 2024,
       "title": "Paradigms in Security Protocol Verification: A Multi-Tool Analysis",
-      "authors": ["Le Vinh Thinh"],
+      "authors": [
+        "Le Vinh Thinh"
+      ],
       "venue": "Journal of Science and Technology on Information Security, (3), 62–81",
       "publisher": "Information Security Journal (VGISC)",
       "type": "journal",
@@ -380,14 +566,21 @@
       "doi": "10.54654/isj.v3i23.1059",
       "url": "https://doi.org/10.54654/isj.v3i23.1059",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:9c2xU6iGI7YC",
-      "citations": 2,
-      "tags": ["Formal Verification", "Security Protocols"]
+      "citations": 3,
+      "tags": [
+        "Formal Verification",
+        "Security Protocols"
+      ]
     },
     {
       "id": "dtos-rao-gtsd-2024",
       "year": 2024,
       "title": "Dynamic Traffic Optimization System: Leveraging IoT and Fog Computing for Enhanced Urban Mobility with the RAO Algorithm",
-      "authors": ["Thinh Vinh Le", "Duy Lap Le", "Huan Thien Tran"],
+      "authors": [
+        "Thinh Vinh Le",
+        "Duy Lap Le",
+        "Huan Thien Tran"
+      ],
       "venue": "International Conference on Green Technology and Sustainable Development (GTSD 2024), LNNS, pp. 73–84",
       "publisher": "Springer",
       "type": "conference",
@@ -397,13 +590,22 @@
       "url": "https://doi.org/10.1007/978-3-031-76197-3_7",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:OcBU2YAGkTUC",
       "citations": 1,
-      "tags": ["RAO Algorithm", "Smart City", "IoT", "Fog Computing"]
+      "tags": [
+        "RAO Algorithm",
+        "Smart City",
+        "IoT",
+        "Fog Computing"
+      ]
     },
     {
       "id": "scyther-tamarin-jte-2024",
       "year": 2024,
       "title": "Advancing Security Protocol Verification: A Comparative Study of Scyther, Tamarin",
-      "authors": ["Thi-Minh-Chau Le", "Xuan Thang Pham", "Vinh Thinh Le"],
+      "authors": [
+        "Thi-Minh-Chau Le",
+        "Xuan Thang Pham",
+        "Vinh Thinh Le"
+      ],
       "venue": "Journal of Technical Education Science, 19(Special Issue 01), 43–53",
       "publisher": "HCMUTE",
       "type": "journal",
@@ -412,14 +614,22 @@
       "doi": "10.54644/jte.2024.1523",
       "url": "https://doi.org/10.54644/jte.2024.1523",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:a9-T7VOCCH8C",
-      "citations": 11,
-      "tags": ["Scyther", "Tamarin", "Protocol Verification"]
+      "citations": 12,
+      "tags": [
+        "Scyther",
+        "Tamarin",
+        "Protocol Verification"
+      ]
     },
     {
       "id": "omnipose-se-hsi-2024",
       "year": 2024,
       "title": "Enhancing Human Pose Estimation with SE-Block in the OmniPose Model",
-      "authors": ["Khac-Anh Phu", "Van-Dung Hoang", "Thinh Vinh Le"],
+      "authors": [
+        "Khac-Anh Phu",
+        "Van-Dung Hoang",
+        "Thinh Vinh Le"
+      ],
       "venue": "2024 16th International Conference on Human System Interaction (HSI), pp. 1–6",
       "publisher": "IEEE",
       "type": "conference",
@@ -428,14 +638,21 @@
       "doi": "10.1109/hsi61632.2024.10613579",
       "url": "https://doi.org/10.1109/hsi61632.2024.10613579",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:ODE9OILHJdcC",
-      "citations": 5,
-      "tags": ["Human Pose Estimation", "Deep Learning"]
+      "citations": 6,
+      "tags": [
+        "Human Pose Estimation",
+        "Deep Learning"
+      ]
     },
     {
       "id": "shortest-path-rao-mspn-2023",
       "year": 2023,
       "title": "Building the Shortest Path Database in Urban Traffic Network Using RAO Algorithm",
-      "authors": ["Le Vinh Thinh", "Tran Thien Huan", "Nguyen Van Long"],
+      "authors": [
+        "Le Vinh Thinh",
+        "Tran Thien Huan",
+        "Nguyen Van Long"
+      ],
       "venue": "International Conference on Mobile, Secure, and Programmable Networking (MSPN 2023), LNCS, pp. 52–70",
       "publisher": "Springer",
       "type": "conference",
@@ -445,13 +662,22 @@
       "url": "https://doi.org/10.1007/978-3-031-52426-4_4",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:4hFrxpcac9AC",
       "citations": 6,
-      "tags": ["Urban Traffic", "RAO Algorithm", "Smart City"]
+      "tags": [
+        "Urban Traffic",
+        "RAO Algorithm",
+        "Smart City"
+      ]
     },
     {
       "id": "tevac-icsse-2023",
       "year": 2023,
       "title": "TEVAC: Trusted Evacuation System based Fog Computing",
-      "authors": ["Thinh Le Vinh", "Huan Tran Thien", "Trung Nguyen Huu", "Samia Bouzefrane"],
+      "authors": [
+        "Thinh Le Vinh",
+        "Huan Tran Thien",
+        "Trung Nguyen Huu",
+        "Samia Bouzefrane"
+      ],
       "venue": "2023 International Conference on System Science and Engineering (ICSSE), pp. 164–169",
       "publisher": "IEEE",
       "type": "conference",
@@ -461,13 +687,22 @@
       "url": "https://doi.org/10.1109/icsse58758.2023.10227231",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:OTTXONDVkokC",
       "citations": 4,
-      "tags": ["Evacuation System", "Fog Computing", "Trust"]
+      "tags": [
+        "Evacuation System",
+        "Fog Computing",
+        "Trust"
+      ]
     },
     {
       "id": "he-dp-fl-future-internet-2023",
       "year": 2023,
       "title": "Exploring Homomorphic Encryption and Differential Privacy Techniques towards Secure Federated Learning Paradigm",
-      "authors": ["Rezak Aziz", "Soumya Banerjee", "Samia Bouzefrane", "Thinh Le Vinh"],
+      "authors": [
+        "Rezak Aziz",
+        "Soumya Banerjee",
+        "Samia Bouzefrane",
+        "Thinh Le Vinh"
+      ],
       "venue": "Future Internet, 15(9), 310",
       "publisher": "MDPI",
       "type": "journal",
@@ -477,13 +712,22 @@
       "url": "https://doi.org/10.3390/fi15090310",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:WJVC3Jt7v1AC",
       "citations": 191,
-      "tags": ["Homomorphic Encryption", "Differential Privacy", "Federated Learning"]
+      "tags": [
+        "Homomorphic Encryption",
+        "Differential Privacy",
+        "Federated Learning"
+      ]
     },
     {
       "id": "wifi-qos-cloud-theory-2021",
       "year": 2021,
       "title": "Proposing the Service Quality Control Model of Wi-Fi System Based on Cloud Theory",
-      "authors": ["Le Vinh Thinh", "Nguyen Le Van Thanh", "Tran Thien Huan", "Do Minh Hau"],
+      "authors": [
+        "Le Vinh Thinh",
+        "Nguyen Le Van Thanh",
+        "Tran Thien Huan",
+        "Do Minh Hau"
+      ],
       "venue": "International Conference on Advanced Mechanical Engineering, Automation and Sustainable Development (ICAMASD), LNME, pp. 823–828",
       "publisher": "Springer",
       "type": "conference",
@@ -493,13 +737,21 @@
       "url": "https://doi.org/10.1007/978-3-030-99666-6_120",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:HtEfBTGE9r8C",
       "citations": 2,
-      "tags": ["Cloud Theory", "Wi-Fi QoS"]
+      "tags": [
+        "Cloud Theory",
+        "Wi-Fi QoS"
+      ]
     },
     {
       "id": "human-gait-imu-2021",
       "year": 2021,
       "title": "Human Gait Classification Model Based on Data of IMU Sensor and Multilayer Perceptron Neural Network Model",
-      "authors": ["Le Vinh Thinh", "Nguyen Le Van Thanh", "Tran Thien Huan", "Nguyen Thanh Nha"],
+      "authors": [
+        "Le Vinh Thinh",
+        "Nguyen Le Van Thanh",
+        "Tran Thien Huan",
+        "Nguyen Thanh Nha"
+      ],
       "venue": "International Conference on Advanced Mechanical Engineering, Automation and Sustainable Development (ICAMASD), LNME, pp. 829–834",
       "publisher": "Springer",
       "type": "conference",
@@ -509,13 +761,22 @@
       "url": "https://doi.org/10.1007/978-3-030-99666-6_121",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:LO7wyVUgiFcC",
       "citations": 0,
-      "tags": ["IMU Sensor", "Neural Network", "IoT"]
+      "tags": [
+        "IMU Sensor",
+        "Neural Network",
+        "IoT"
+      ]
     },
     {
       "id": "property-based-token-ccpe-2020",
       "year": 2020,
       "title": "Property-based token attestation in mobile computing",
-      "authors": ["Thinh Le Vinh", "Hervé Cagnon", "Samia Bouzefrane", "Soumya Banerjee"],
+      "authors": [
+        "Thinh Le Vinh",
+        "Hervé Cagnon",
+        "Samia Bouzefrane",
+        "Soumya Banerjee"
+      ],
       "venue": "Concurrency and Computation: Practice and Experience, 32(1), e4350",
       "publisher": "Wiley",
       "type": "journal",
@@ -525,13 +786,20 @@
       "url": "https://doi.org/10.1002/cpe.4350",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:NXb4pA-qfm4C",
       "citations": 10,
-      "tags": ["Token Attestation", "Mobile Computing", "Security"]
+      "tags": [
+        "Token Attestation",
+        "Mobile Computing",
+        "Security"
+      ]
     },
     {
       "id": "trusted-cloudlet-fog-gtsd-2020",
       "year": 2020,
       "title": "Computational Intelligence Towards Trusted Cloudlet Based Fog Computing",
-      "authors": ["Thinh Vinh Le", "Tran Thien Huan"],
+      "authors": [
+        "Thinh Vinh Le",
+        "Tran Thien Huan"
+      ],
       "venue": "2020 5th International Conference on Green Technology and Sustainable Development (GTSD), pp. 141–147",
       "publisher": "IEEE",
       "type": "conference",
@@ -541,13 +809,21 @@
       "url": "https://doi.org/10.1109/gtsd50082.2020.9303091",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:mlAyqtXpCwEC",
       "citations": 7,
-      "tags": ["Fog Computing", "Cloudlet", "Trust"]
+      "tags": [
+        "Fog Computing",
+        "Cloudlet",
+        "Trust"
+      ]
     },
     {
       "id": "power-system-stability-gtsd-2020",
       "year": 2020,
       "title": "Stability Identification of Power System Based Neural Network Training",
-      "authors": ["Nguyen Ngoc Au", "Le Vinh Thinh", "Tran Thien Huan"],
+      "authors": [
+        "Nguyen Ngoc Au",
+        "Le Vinh Thinh",
+        "Tran Thien Huan"
+      ],
       "venue": "International Conference on Green Technology and Sustainable Development (GTSD), AISC, pp. 230–242",
       "publisher": "Springer",
       "type": "conference",
@@ -557,13 +833,21 @@
       "url": "https://doi.org/10.1007/978-3-030-62324-1_20",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:umqufdRvDiIC",
       "citations": 1,
-      "tags": ["Neural Network", "Power Systems"]
+      "tags": [
+        "Neural Network",
+        "Power Systems"
+      ]
     },
     {
       "id": "blockchain-connected-vehicles-mspn-2020",
       "year": 2020,
       "title": "Graph Based Subjective Matching of Trusted Strings and Blockchain Based Filtering for Connected Vehicles",
-      "authors": ["Mamoudou Sangare", "Soumya Banerjee", "Paul Mühlethaler", "Thinh Le Vinh"],
+      "authors": [
+        "Mamoudou Sangare",
+        "Soumya Banerjee",
+        "Paul Mühlethaler",
+        "Thinh Le Vinh"
+      ],
       "venue": "International Conference on Mobile, Secure, and Programmable Networking (MSPN), LNCS, pp. 1–14",
       "publisher": "Springer",
       "type": "conference",
@@ -573,13 +857,22 @@
       "url": "https://doi.org/10.1007/978-3-030-67550-9_1",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:2VqYfGB8ITEC",
       "citations": 1,
-      "tags": ["Blockchain", "Connected Vehicles", "Trust"]
+      "tags": [
+        "Blockchain",
+        "Connected Vehicles",
+        "Trust"
+      ]
     },
     {
       "id": "ddos-proxy-gateway-icsse-2019",
       "year": 2019,
       "title": "Controlling Web Traffic and Preventing DoS/DDoS Attacks in Networks with the Proxy Gateway Security Solution Built on Open Hardware",
-      "authors": ["Chinh N. Huynh", "Tam T. Huynh", "Thinh Vinh Le", "Tan Hanh"],
+      "authors": [
+        "Chinh N. Huynh",
+        "Tam T. Huynh",
+        "Thinh Vinh Le",
+        "Tan Hanh"
+      ],
       "venue": "2019 International Conference on System Science and Engineering (ICSSE), pp. 239–244",
       "publisher": "IEEE",
       "type": "conference",
@@ -589,13 +882,19 @@
       "url": "https://doi.org/10.1109/icsse.2019.8823114",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:HIFyuExEbWQC",
       "citations": 4,
-      "tags": ["DDoS", "Network Security", "Open Hardware"]
+      "tags": [
+        "DDoS",
+        "Network Security",
+        "Open Hardware"
+      ]
     },
     {
       "id": "phd-thesis-cnam-2017",
       "year": 2017,
       "title": "Security and Trust in Mobile Cloud Computing (La sécurité et la confiance pour le Cloud computing mobile)",
-      "authors": ["Thinh Le Vinh"],
+      "authors": [
+        "Thinh Le Vinh"
+      ],
       "venue": "Ph.D. Dissertation, Conservatoire National des Arts et Métiers (CNAM), Paris, France",
       "publisher": "CNAM Paris",
       "type": "thesis",
@@ -605,13 +904,22 @@
       "url": "https://doi.org/10.70675/173ddfbbze174z4071z8a12zfe1f2a845051",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:IRz6iEL74y4C",
       "citations": 5,
-      "tags": ["Ph.D. Thesis", "Mobile Cloud Computing", "Security", "Trust"]
+      "tags": [
+        "Ph.D. Thesis",
+        "Mobile Cloud Computing",
+        "Security",
+        "Trust"
+      ]
     },
     {
       "id": "trusted-computing-pemwn-2016",
       "year": 2016,
       "title": "Convergence in trusted computing and virtualized systems: A new dimension towards trusted intelligent system",
-      "authors": ["Thinh Le", "Samia Bouzefrane", "Soumya Banerjee"],
+      "authors": [
+        "Thinh Le",
+        "Samia Bouzefrane",
+        "Soumya Banerjee"
+      ],
       "venue": "5th IFIP/IEEE International Conference on Performance Evaluation and Modeling in Wired and Wireless Networks (PEMWN), pp. 1–6",
       "publisher": "IEEE",
       "type": "conference",
@@ -621,13 +929,21 @@
       "url": "https://doi.org/10.1109/pemwn.2016.7842896",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:0izLItjtcgwC",
       "citations": 4,
-      "tags": ["Trusted Computing", "Virtualization"]
+      "tags": [
+        "Trusted Computing",
+        "Virtualization"
+      ]
     },
     {
       "id": "energy-efficiency-mcc-ficloudw-2016",
       "year": 2016,
       "title": "Energy Efficiency in Mobile Cloud Computing Architectures",
-      "authors": ["Thinh Le Vinh", "Reddy Pallavali", "Fatiha Houacine", "Samia Bouzefrane"],
+      "authors": [
+        "Thinh Le Vinh",
+        "Reddy Pallavali",
+        "Fatiha Houacine",
+        "Samia Bouzefrane"
+      ],
       "venue": "2016 IEEE 4th International Conference on Future Internet of Things and Cloud Workshops (FiCloudW), pp. 326–331",
       "publisher": "IEEE",
       "type": "conference",
@@ -637,13 +953,22 @@
       "url": "https://doi.org/10.1109/w-ficloud.2016.72",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:IUKN3-7HHlwC",
       "citations": 14,
-      "tags": ["Mobile Cloud Computing", "Energy Efficiency"]
+      "tags": [
+        "Mobile Cloud Computing",
+        "Energy Efficiency"
+      ]
     },
     {
       "id": "middleware-mobile-sensors-2015",
       "year": 2015,
       "title": "Middleware to Integrate Mobile Devices, Sensors and Cloud Computing",
-      "authors": ["Thinh Le Vinh", "Samia Bouzefrane", "Jean-Marc Farinone", "Amir Attar", "Brian P. Kennedy"],
+      "authors": [
+        "Thinh Le Vinh",
+        "Samia Bouzefrane",
+        "Jean-Marc Farinone",
+        "Amir Attar",
+        "Brian P. Kennedy"
+      ],
       "venue": "Procedia Computer Science, 52, 234–243",
       "publisher": "Elsevier",
       "type": "conference",
@@ -653,13 +978,20 @@
       "url": "https://doi.org/10.1016/j.procs.2015.05.061",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:_5tno0g5mFcC",
       "citations": 55,
-      "tags": ["Middleware", "Sensors", "Mobile Cloud"]
+      "tags": [
+        "Middleware",
+        "Sensors",
+        "Mobile Cloud"
+      ]
     },
     {
       "id": "trusted-platforms-hpcc-2014",
       "year": 2014,
       "title": "Trusted Platforms to Secure Mobile Cloud Computing",
-      "authors": ["Thinh Le", "Samia Bouzefrane"],
+      "authors": [
+        "Thinh Le",
+        "Samia Bouzefrane"
+      ],
       "venue": "16th IEEE International Conference on High Performance Computing and Communications (HPCC), Paris, France, pp. 1096–1103",
       "publisher": "IEEE",
       "type": "conference",
@@ -669,13 +1001,18 @@
       "url": "https://doi.org/10.1109/hpcc.2014.180",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:dBIO0h50nwkC",
       "citations": 20,
-      "tags": ["Trusted Platform", "Mobile Cloud Computing"]
+      "tags": [
+        "Trusted Platform",
+        "Mobile Cloud Computing"
+      ]
     },
     {
       "id": "qlhttt-jte-2011",
       "year": 2011,
       "title": "Quản lý hệ thống thông tin",
-      "authors": ["Vinh Thinh Le"],
+      "authors": [
+        "Vinh Thinh Le"
+      ],
       "venue": "Journal of Technical Education Science (Tạp chí Khoa học Giáo dục Kỹ thuật)",
       "publisher": "HCMUTE",
       "type": "journal",
@@ -685,7 +1022,9 @@
       "url": "",
       "scholarUrl": "",
       "citations": 0,
-      "tags": ["Information Systems"]
+      "tags": [
+        "Information Systems"
+      ]
     }
   ]
 }
