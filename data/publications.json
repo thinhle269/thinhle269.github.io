@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-30",
+  "lastSynced": "2026-12-31",
   "source": "Google Scholar (06yen7sAAAAJ) + ORCID (0000-0001-5951-096X) + OpenAlex + CrossRef",
   "ownerNamePatterns": [
     "Thinh Le Vinh",
@@ -297,7 +297,7 @@
       "doi": "10.1016/j.patrec.2026.03.017",
       "url": "https://doi.org/10.1016/j.patrec.2026.03.017",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:yFnVuubrUp4C",
-      "citations": 4,
+      "citations": 5,
       "tags": [
         "Computer Vision",
         "Pattern Recognition"
@@ -353,6 +353,26 @@
         "Survey",
         "Security"
       ]
+    },
+    {
+      "id": "supplementary-data-for-sensitivi-2026",
+      "year": 2026,
+      "title": "Supplementary data for Sensitivity of model comparisons to the evaluation population: A case study in human non-TATA promoter recognition",
+      "authors": [
+        "Huynh Danh Phuoc",
+        "Quoc Bao Diep",
+        "Thinh Le Vinh"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publisher": "",
+      "type": "journal",
+      "isMainAuthor": false,
+      "authorRole": "coauthor",
+      "doi": "10.5281/zenodo.25781343",
+      "url": "https://doi.org/10.5281/zenodo.25781343",
+      "scholarUrl": "",
+      "citations": 0,
+      "tags": []
     },
     {
       "id": "fl-trust-fuzzy-fog-2025",
@@ -469,7 +489,7 @@
       "doi": "10.1109/mapr67746.2025.11133942",
       "url": "https://doi.org/10.1109/mapr67746.2025.11133942",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:HtS1dXgVpQUC",
-      "citations": 6,
+      "citations": 7,
       "tags": [
         "MobileNets",
         "Computer Vision"
