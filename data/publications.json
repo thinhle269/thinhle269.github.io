@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-31",
+  "lastSynced": "2027-01-01",
   "source": "Google Scholar (06yen7sAAAAJ) + ORCID (0000-0001-5951-096X) + OpenAlex + CrossRef",
   "ownerNamePatterns": [
     "Thinh Le Vinh",
@@ -731,7 +731,7 @@
       "doi": "10.3390/fi15090310",
       "url": "https://doi.org/10.3390/fi15090310",
       "scholarUrl": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=06yen7sAAAAJ&citation_for_view=06yen7sAAAAJ:WJVC3Jt7v1AC",
-      "citations": 191,
+      "citations": 192,
       "tags": [
         "Homomorphic Encryption",
         "Differential Privacy",
